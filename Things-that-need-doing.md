@@ -1,0 +1,1 @@
+- Interrupt driven software serial that works with V0p2_main at 9600 baud. There is an almost working implementation [here](), with notes [here](). **NO LINKS YET DUE TO GITHUB MERGE PROBLEMS**
