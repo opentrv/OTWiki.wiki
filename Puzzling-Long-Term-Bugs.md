@@ -1,3 +1,5 @@
+A list of bugs that we'd like help solving.
+
 ## A list of bugs that we have not been able to/had the time to solve.
 - Failure to program ATMega328p EEPROM on long (>8 bytes?) writes.
     - Long writes to the EEPROM do not always persist on reset.
