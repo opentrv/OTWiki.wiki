@@ -1,1 +1,10 @@
 Welcome to the OpenTRV wiki!
+
+## [Where to find things](https://github.com/opentrv/OTWiki/wiki/Where-to-find-things)
+Where to find the various software and hardware components of OpenTRV.
+
+## [Things that need doing](https://github.com/opentrv/OTWiki/wiki/Things-that-need-doing)
+Various tasks that people who want to contribute can work on.
+
+## [Puzzling Long Term Bugs](https://github.com/opentrv/OTWiki/wiki/Puzzling-Long-Term-Bugs)
+A list of bugs that we'd like help solving.
