@@ -1,3 +1,4 @@
 Various tasks that people who want to contribute can work on.
 
 - Interrupt driven software serial that works with V0p2_main at 9600 baud. There is an almost working implementation [here](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTV0P2BASE_SoftSerialAsync.h), with notes [here](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTV0P2BASE_SoftSerialAsync_NOTES.md).
+- Cleaning up the OTRN2483Link library, to bring it in line with OTRM23BLink and OTSIM900Link. The relevant [header](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTRN2483Link_OTRN2483Link.h), [source](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTRN2483Link_OTRN2483Link.cpp) and [notes](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTRN2483Link_IMPLEMENTATION_NOTES.txt)
