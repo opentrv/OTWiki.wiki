@@ -1,3 +1,5 @@
+Where to find the various software and hardware components of OpenTRV.
+
 ## Embedded Hardware and Firmware
 - [OpenTRV](https://github.com/DamonHD/OpenTRV): This is the OpenTRV (Open-Source Thermostatic Radiator Valve) project. Contains software and hardware elements.
 - [V0p2](https://github.com/DamonHD/OpenTRV/tree/master/Arduino): Eagle schematics and the main source code for the Arduino Uno based V0p2 series.
