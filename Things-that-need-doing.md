@@ -1,1 +1,3 @@
+Various tasks that people who want to contribute can work on.
+
 - Interrupt driven software serial that works with V0p2_main at 9600 baud. There is an almost working implementation [here](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTV0P2BASE_SoftSerialAsync.h), with notes [here](https://github.com/opentrv/OTRadioLink/blob/master/content/OTRadioLink/utility/OTV0P2BASE_SoftSerialAsync_NOTES.md).
