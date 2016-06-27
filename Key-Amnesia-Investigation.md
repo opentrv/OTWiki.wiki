@@ -4,6 +4,7 @@ To isolate the conditions and causes of key and node association loss on REV7s a
 Specifically, the first time a key or node association is set, it is not retained in the EEPROM.
 
 # Where to find things:
+**These are in a temporary development area before they are moved into test and/or distributable content areas. These links may change.**
 - [Full report]()
 - [Hex files of EEPROM dumps.]() These are all in intel hex format, except for a brief description at the start.
 
