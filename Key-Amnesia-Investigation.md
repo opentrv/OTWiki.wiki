@@ -1,0 +1,38 @@
+# Aim
+To isolate the conditions and causes of key and node association loss on REV7s and REV10s running the DORM1-1.0.4-20160315 release of the V0p2_Main firmware.
+
+Specifically, the first time a key or node association is set, it is not retained in the EEPROM.
+
+# Where to find things:
+- [Full report]()
+- [Hex files of EEPROM dumps.]() These are all in intel hex format, except for a brief description at the start.
+
+# Summary of findings:
+- The key is definitely written to EEPROM.
+- The key is always lost to all FFs.
+- Key loss and retention are independent of resetting and power-cycling.
+- Long term key retention only seems to require the EEPROM location to be written to and then cleared first.
+
+**NOTE:** All tests so far have been short term i.e. < 1 hr.
+
+# Future tests:
+- Is key retention independent of EEPROM location?
+- Is key retention independent time?
+    - Powered on?
+    - Powered off?
+- Is key retention independent of brown out detection voltage?
+- Is key retention dependent on EEPROM access to:
+    - Location containing key?
+    - Other locations?
+- Is key retained after a set-clear-set cycle, with no resets? i.e.:
+    - K B xx...
+    - K B *
+    - K B xx...
+
+# Links
+Although we have not been able to find any references to our specific problem, there were a couple of interesting articles and discussions on EEPROM corruption.
+
+- [Atmel article on preventing EEPROM corruption.](http://atmel.force.com/support/articles/en_US/FAQ/Prevent-EEPROM-corruption)
+- [Thread on avrfreaks.net.](http://www.avrfreaks.net/forum/eeprom-data-corruption-1)
+    - http://www.avrfreaks.net/comment/664433#comment-664433
+    - http://www.avrfreaks.net/comment/458731#comment-458731
