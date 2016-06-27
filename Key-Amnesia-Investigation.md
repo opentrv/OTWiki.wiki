@@ -29,6 +29,7 @@ Specifically, the first time a key or node association is set, it is not retaine
     - K B xx...
     - K B *
     - K B xx...
+- Longer key retention tests will be part of our general long term tests.
 
 # Links
 Although we have not been able to find any references to our specific problem, there were a couple of interesting articles and discussions on EEPROM corruption.
