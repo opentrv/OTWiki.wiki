@@ -5,8 +5,8 @@ Specifically, the first time a key or node association is set, it is not retaine
 
 # Where to find things:
 **These are in a temporary development area before they are moved into test and/or distributable content areas. These links may change.**
-- [Full report]()
-- [Hex files of EEPROM dumps.]() These are all in intel hex format, except for a brief description at the start.
+- [Full report](https://github.com/opentrv/OTRadioLink/blob/master/dev/v0p2_key_amnesia/eeprom_tests.md)
+- [Hex files of EEPROM dumps.](https://github.com/opentrv/OTRadioLink/tree/master/dev/v0p2_key_amnesia/EEPROM%20memory%20dumps) These are all in intel hex format, except for a brief description at the start.
 
 # Summary of findings:
 - The key is definitely written to EEPROM.
