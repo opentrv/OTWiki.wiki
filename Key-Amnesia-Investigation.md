@@ -21,6 +21,7 @@ To reproduce:
 - Key loss and retention are independent of resetting and power-cycling.
 - Long term key retention only seems to require the EEPROM location to be written to and then cleared first.
 - No other EEPROM locations currently in use seem to be affected.
+- Our underlying key setting and reading functions appear to work as expected (tested on the same REV7 in a minimal program).
 
 **NOTE:** All tests so far have been short term i.e. < 1 hr.
 
@@ -38,9 +39,9 @@ To reproduce:
     - K B *
     - K B xx...
 - Longer key retention tests will be part of our general long term tests.
-- EEPROM tests without using V0p2 firmware.
-- Is the length of the key important?
-- Is the rate at which the key is written important?
+- ~~EEPROM tests without using V0p2 firmware.~~
+- ~~Is the length of the key important?~~
+- ~~Is the rate at which the key is written important?~~
 
 # Links
 Although we have not been able to find any references to our specific problem, there were a couple of interesting articles and discussions on EEPROM corruption.
