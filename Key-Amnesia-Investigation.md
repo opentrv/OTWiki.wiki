@@ -39,6 +39,8 @@ To reproduce:
     - K B *
     - K B xx...
 - Longer key retention tests will be part of our general long term tests.
+- Make sure we aren't accidentally erasing the key somewhere else.
+- Test a minimal V0p2_Main, turning options on one at a time.
 - ~~EEPROM tests without using V0p2 firmware.~~
 - ~~Is the length of the key important?~~
 - ~~Is the rate at which the key is written important?~~
