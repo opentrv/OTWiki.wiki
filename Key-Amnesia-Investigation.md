@@ -15,10 +15,14 @@ To reproduce:
 - Set a key.
 - The key will be lost after the first packet to be transmitted.
 
-# Summary of findings:
+# Summary of findings
 The key loss was caused due to the Tx message counter being improperly initialised.
 
 See [Cause of key loss](https://github.com/opentrv/OTRadioLink/tree/master/dev/v0p2_key_amnesia/2_key_loss_isolation) for more details.
+
+# Further Work
+- Find out if decoding secure frames can cause this behaviour.
+- Make a fix and test to make sure this is the only cause.
 
 # Links
 Although we have not been able to find any references to our specific problem, there were a couple of interesting articles and discussions on EEPROM corruption.
