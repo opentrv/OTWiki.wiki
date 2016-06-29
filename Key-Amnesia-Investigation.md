@@ -3,6 +3,8 @@ To isolate the conditions and causes of key and node association loss on REV7s a
 
 Specifically, the first time a key or node association is set, it is not retained in the EEPROM.
 
+This is linked to [TODO-907](https://opentrv.atlassian.net/browse/TODO-907)
+
 # Where to find things:
 **These are in a temporary development area before they are moved into test and/or distributable content areas. These links may change.**
 - [Key loss reproduction investigation](https://github.com/opentrv/OTRadioLink/tree/master/dev/v0p2_key_amnesia/1_key_loss_reproduction)
