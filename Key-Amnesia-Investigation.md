@@ -1,3 +1,5 @@
+This has been fixed in tag https://github.com/opentrv/OTRadioLink/tree/20160701-KeyLossFixed
+
 # Aim
 To isolate the conditions and causes of key and node association loss on REV7s and REV10s running the DORM1-1.0.4-20160315 release of the V0p2_Main firmware.
 
@@ -23,7 +25,7 @@ The key loss was caused due to the Tx message counter being improperly initialis
 See [Cause of key loss](https://github.com/opentrv/OTRadioLink/tree/master/dev/v0p2_key_amnesia/2_key_loss_isolation) for more details.
 
 # Further Work
-- Find out if decoding secure frames can cause this behaviour.
+- ~~Find out if decoding secure frames can cause this behaviour.~~
 - Make a fix and test to make sure this is the only cause.
 
 # Links
