@@ -5,6 +5,9 @@ This wiki is written for the code in tag: https://github.com/opentrv/OTMakeSuppo
 
 TODO
 
+1) Equipment / rig supplied.
+2) Equipment that test should already have.
+
 ## 1. Setup the Raspberry Pi for WIFI access.
 ### Initial Setup
 1. Connect a monitor and a mouse and keyboard to the Raspberry Pi (RPi).
