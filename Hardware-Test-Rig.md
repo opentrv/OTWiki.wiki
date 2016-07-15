@@ -56,17 +56,17 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/overview
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/rev7_testing.jpg]]
 
 ### Tests
-Serial:         Loop back test on serial.
-Vcc:            Checks the measured supply voltage is within tolerance.
-Xtal:           Compares the crystal to the internal resonator.
-LightSensor:    Checks the output from the phototransistor is not 0 or 255.
-SHT21:          Checks the SHT21 is giving a sane temperature value (15 < T < 40)
-RFM23B:         Checks the RFM23B can be talked to over SPI.
-Buttons:        Checks the button is not stuck on.
-Potentiometer:  Checks the pot is not at either end.
-MotorLeft:      Checks the H-Bridge will run when the ML pin is pulled low.
-MotorRight:     Checks the H-Bridge will run when the MR pin is pulled low.
-UILED:          Flashes the onboard LED
+- Serial:         Loop back test on serial.
+- Vcc:            Checks the measured supply voltage is within tolerance.
+- Xtal:           Compares the crystal to the internal resonator.
+- LightSensor:    Checks the output from the phototransistor is not 0 or 255.
+- SHT21:          Checks the SHT21 is giving a sane temperature value (15 < T < 40)
+- RFM23B:         Checks the RFM23B can be talked to over SPI.
+- Buttons:        Checks the button is not stuck on.
+- Potentiometer:  Checks the pot is not at either end.
+- MotorLeft:      Checks the H-Bridge will run when the ML pin is pulled low.
+- MotorRight:     Checks the H-Bridge will run when the MR pin is pulled low.
+- UILED:          Flashes the onboard LED
 
 ## RPi Connections:
 
