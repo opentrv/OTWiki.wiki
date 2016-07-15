@@ -48,12 +48,25 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/overview
     - MAKE SURE YOU DO THIS BEFORE PLUGGING IN THE I2CEXT!
     - The polarity is not important.
 4. Plug the 14 pin cable into the I2CEXT connector on the REV7.
-5. Wait for the tests to finish.
+5. Wait for the tests to finish. All the tests will be run, even if some fail.
     - On success, the program will print 'ALL TESTS PASSED' in green.
     - On failure, the program will print 'TESTS FAILED' followed by a list of failed tests, in red.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/hardware%20test%20output.jpg]]
     - The LED cannot be tested by the program, but will start blinking once the tests are completed.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/rev7_testing.jpg]]
+
+### Tests
+Serial:         Loop back test on serial.
+Vcc:            Checks the measured supply voltage is within tolerance.
+Xtal:           Compares the crystal to the internal resonator.
+LightSensor:    Checks the output from the phototransistor is not 0 or 255.
+SHT21:          Checks the SHT21 is giving a sane temperature value (15 < T < 40)
+RFM23B:         Checks the RFM23B can be talked to over SPI.
+Buttons:        Checks the button is not stuck on.
+Potentiometer:  Checks the pot is not at either end.
+MotorLeft:      Checks the H-Bridge will run when the ML pin is pulled low.
+MotorRight:     Checks the H-Bridge will run when the MR pin is pulled low.
+UILED:          Flashes the onboard LED
 
 ## RPi Connections:
 
