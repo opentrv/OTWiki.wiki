@@ -43,13 +43,15 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/overview
 
 ### Usage
 1. Open an terminal on the Pi and run './test.py'
-2. Plug the H-Bridge cables into the REV7 H-Bridge connectors (See photo).
+2. Make sure the potentiometer is central, lighting conditions are not too bright or too dark and that non of the buttons are pressed.
+3. Plug the H-Bridge cables into the REV7 H-Bridge connectors (See photo).
     - MAKE SURE YOU DO THIS BEFORE PLUGGING IN THE I2CEXT!
     - The polarity is not important.
-3. Plug the 14 pin cable into the I2CEXT connector on the REV7.
-4. Wait for the tests to finish.
+4. Plug the 14 pin cable into the I2CEXT connector on the REV7.
+5. Wait for the tests to finish.
     - On success, the program will print 'ALL TESTS PASSED' in green.
     - On failure, the program will print 'TESTS FAILED' followed by a list of failed tests, in red.
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/hardware%20test%20output.jpg]]
     - The LED cannot be tested by the program, but will start blinking once the tests are completed.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/rev7_testing.jpg]]
 
