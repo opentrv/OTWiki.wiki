@@ -16,33 +16,34 @@ This wiki is written for the code in tag: **MAKE TAG!!!**
 
 # 2. Setup the Raspberry Pi
 1. Plug the USB hub into the RPi using the USB-A to B Cable
-<photo>
+[[ OTMakeSupport/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub.jpg]]
 1. Plug the USB-A to micro USB cable into the RPi and the USB hub.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub2.jpg]]
 1. Plug a micro USB cable into the USB hub.
 1. Plug the FTDI cable into the USB hub.
 1. Plug the USBTinyISP into the USB hub, using a USB-A to B cable.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub3.jpg]]
 1. Plug the mouse and keyboard into the USB hub.
 1. Plug the HDMI cable for the monitor into the RPi.
 1. Ensure that the SD card is correctly inserted in the RPI.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-sdcard.jpg]]
 1. Plug the USB hub into a mains socket, using the cable provided.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/hub-psu.jpg]]
 1. Wait for the RPi to boot into a desktop.
 1. Open a terminal window by pressing CTRL+ALT+TAB.
 
 # 3. Program the REV10s
 ## Setup
 1. Ensure that the USBTinyISP is plugged in and that the green LED is on.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/isp.jpg]]
 1. Ensure that a terminal window is open.
 
 ## Usage
+1. Ensure the REV10 does not have a SIM900 inserted.
 1. Ensure that the pins on the 20 pin header of the REV10 have been clipped as shown.
-<photo>
+https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-pins.jpg
 1. Plug the 6-pin IDC header into the REV10.
-<photo>
+https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-isp.jpg
 1. Plug the micro USB cable attached to the USB hub into the REV10
 1. Type './program.sh' into the terminal window and press ENTER.
 1. Wait for avrdude to finish.
@@ -55,10 +56,8 @@ This wiki is written for the code in tag: **MAKE TAG!!!**
 1. Type './rev10HardwareTest.py' into the terminal window and press ENTER.
 
 ## Usage
-1. Plug a SIM900 into the REV10.
-<photo>
 1. Plug the FTDI cable into the 20 pin connector of the REV10.
-<photo>
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-ftdi.jpg]]
 1. Plug the micro USB cable to the REV10.
 1. Wait for the tests to finish. All the tests will be run, even if some fail.
     - The tests should take ~20 seconds to finish.
@@ -75,7 +74,11 @@ This wiki is written for the code in tag: **MAKE TAG!!!**
 | LightSensor | Checks that the light sensor is sane | Should not be 0 or 255. |
 | RFM23B| Checks that the RFM23B can be talked to. | Sets RFM23B registers to normal values |
 | TMP112 | Checks that the TMP112 returns a sane value | Should be between 15 and 40 C |
-| SIM900 | Checks that the SIM900 responds to an AT command. | Should respond with an 'AT'. |
-| UILED | Flashes LED at the end of the tests. | LED should flash. |
+| UILED  Flashes LED at the end of the tests. | LED should flash. |
 | HeatCall | Will be implemented when board is fixed. | N/A |
 | PSU | This is not implemented as it involves mains power. | N/A |
+| SIM900 | <Checks that the SIM900 responds to an AT command.> Not implemented | Should respond with an 'AT'. |
+
+# 5. Troubleshooting
+- If the RPi fails to start, make sure the SD card is plugged in.
+- If avrdude throws an error, unplug and replug the USBTinyISP.
