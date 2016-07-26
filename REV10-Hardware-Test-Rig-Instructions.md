@@ -1,5 +1,6 @@
-This wiki is written for the code in tag: **MAKE TAG!!!**
+This wiki is written for the code in tag: https://github.com/opentrv/OTMakeSupport/tree/20160726-REV10HardwareTestv0.1.0
 
+The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160726-REV10HardwareTestv0.1.0/Hardware_Testing/rev10TestRig/rev10HardwareTest)
 # 1. Manifest
 ## Equipment Supplied
 - 1x Raspberry Pi w/ SD Card.
@@ -41,9 +42,9 @@ This wiki is written for the code in tag: **MAKE TAG!!!**
 ## Usage
 1. Ensure the REV10 does not have a SIM900 inserted.
 1. Ensure that the pins on the 20 pin header of the REV10 have been clipped as shown.
-https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-pins.jpg
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-pins.jpg]]
 1. Plug the 6-pin IDC header into the REV10.
-https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-isp.jpg
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-isp.jpg]]
 1. Plug the micro USB cable attached to the USB hub into the REV10
 1. Type './program.sh' into the terminal window and press ENTER.
 1. Wait for avrdude to finish.
