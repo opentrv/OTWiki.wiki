@@ -1,4 +1,3 @@
-# REV7 Hardware Test Rig Instructions
 This wiki is written for the code in tag: https://github.com/opentrv/OTMakeSupport/tree/20160715-REV7HardwareTest0.1.1
 
 ## 0. Manifest
