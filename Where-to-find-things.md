@@ -7,6 +7,9 @@ Where to find the various software and hardware components of OpenTRV.
 - [OTAESGCM](https://github.com/opentrv/OTAESGCM): IoT-/Microcontroller- friendly, permissively licensed, AES-GCM implementation as 1.0+ Arduino library.
 - [OTProtocolCC](https://github.com/opentrv/OTProtocolCC): Defintions and support for minimal OpenTRV central-control messages and semantics for COHEAT.
 
+## Programming and testing automation
+- [OTMakeSupport](https://github.com/opentrv/OTMakeSupport): Testing and programming routines for automating production.
+
 ## Server Side
 - [Janus](https://github.com/opentrv/janus): 
 - [ORS](https://github.com/opentrv/ors): OpenTRV REST Server
