@@ -16,7 +16,7 @@ This wiki is written for the code in tag: **MAKE TAG!!!**
 
 # 2. Setup the Raspberry Pi
 1. Plug the USB hub into the RPi using the USB-A to B Cable
-[[ OTMakeSupport/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub.jpg]]
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub.jpg]]
 1. Plug the USB-A to micro USB cable into the RPi and the USB hub.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/RPi-with-hub2.jpg]]
 1. Plug a micro USB cable into the USB hub.
