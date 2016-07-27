@@ -43,11 +43,14 @@ The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160
 1. Ensure the REV10 does not have a SIM900 inserted.
 1. Ensure that the pins on the 20 pin header of the REV10 have been clipped as shown.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-pins.jpg]]
-1. Plug the 6-pin IDC header into the REV10.
+1. Plug the 6-pin IDC header into the REV10. Make sure the red wire on the ribbon cable is on the pin marked VCC.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-isp.jpg]]
 1. Plug the micro USB cable attached to the USB hub into the REV10
 1. Type './program.sh' into the terminal window and press ENTER.
 1. Wait for avrdude to finish.
+    - The output below indicates success.
+    - See section Avrdude Errors in Troubleshooting for failures.
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/avrdude-success.jpg]]
 1. Repeat from step X
 
 # 4. Test the REV10s
@@ -82,4 +85,18 @@ The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160
 
 # 5. Troubleshooting
 - If the RPi fails to start, make sure the SD card is plugged in.
-- If avrdude throws an error, unplug and replug the USBTinyISP.
+
+## Avrdude Errors
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/avrdude-fail1.jpg]]
+- Avrdude cannot talk to the programmer.
+- Make sure the USBTinyISP is plugged in.
+
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/avrdude-fail2.jpg]]
+- The programmer was found but could not communicate with the REV10.
+- Make sure the REV10 is powered correctly.
+- Make sure the programming cable is correctly plugged in to the REV10.
+- Try unplugging the USB cable from the programmer, and plugging it back in.
+
+[[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/avrdude-fail4.jpg]]
+- Avrdude failed to verify the program was written correctly.
+- Press CTRL+C to cancel programming, check the REV10 is powered and try again. If the error repeats, it is likely that the REV10 is faulty.
