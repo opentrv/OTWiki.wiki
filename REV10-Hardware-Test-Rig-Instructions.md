@@ -46,7 +46,7 @@ The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160
 1. Plug the 6-pin IDC header into the REV10. Make sure the red wire on the ribbon cable is on the pin marked VCC.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev10TestRig/rev10HardwareTest/images/rev10-with-isp.jpg]]
 1. Plug the micro USB cable attached to the USB hub into the REV10
-1. Type './program.sh' into the terminal window and press ENTER.
+1. Type './program.sh' into the terminal window and press ENTER. This launches **avrdude**, which does the actual programming.
 1. Wait for avrdude to finish.
     - The output below indicates success.
     - See section Avrdude Errors in Troubleshooting for failures.
