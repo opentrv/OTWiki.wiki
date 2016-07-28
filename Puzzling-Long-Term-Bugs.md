@@ -6,3 +6,6 @@ A list of bugs that we'd like help solving.
     - The SIM900 enters an undocumented state with the same name as the 'PDP-DEACT' state, but cannot start GPRS from it.
     - As far as I can tell, this is undocumented and there is no way out.
     - Current workaround is to reset the SIM900.
+- REV10 occasionally stops sending GSM packets, although the firmware is working correctly and the SIM900 responds as if it is sending.
+    - I assume this is a SIM900 bug.
+    - Currently testing a workaround: Reset SIM900 every 255 messages.
