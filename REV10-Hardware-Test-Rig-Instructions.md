@@ -1,6 +1,6 @@
-This wiki is written for the code in tag: https://github.com/opentrv/OTMakeSupport/tree/20160726-REV10HardwareTestv0.1.0
+This wiki is written for the code in tag: https://github.com/opentrv/OTMakeSupport/tree/20160728-REV10HardwareTestv0.2.1
 
-The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160726-REV10HardwareTestv0.1.0/Hardware_Testing/rev10TestRig/rev10HardwareTest)
+The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160728-REV10HardwareTestv0.2.1/Hardware_Testing/rev10TestRig/rev10HardwareTest)
 # 1. Manifest
 ## Equipment Supplied
 - 1x Raspberry Pi w/ SD Card.
