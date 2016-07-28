@@ -69,6 +69,7 @@ The code can be found [here](https://github.com/opentrv/OTMakeSupport/tree/20160
     - On failure, the program will print 'TESTS FAILED' followed by a list of failed tests, in red.
 [[https://github.com/opentrv/OTMakeSupport/blob/master/Hardware_Testing/rev7TestRig/testrigphotos/hardware%20test%20output.jpg]]
     - The UILED cannot be tested by the program, but will start blinking once the tests are completed.
+    - The boiler relay cannot be tested by the program, but will start clicking and LED1 will start blinking in time with the UILED.
 
 ## Tests
 | Test | Function | Expected Result |
