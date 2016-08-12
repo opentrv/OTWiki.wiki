@@ -1,7 +1,7 @@
 Arduino IDE
 - 20160712: v1.6.8 or newer.
 
-**NOTE**: The 'Arduino AVR Boards' config must be <= v1.6.11.
+**NOTE**: The 'Arduino AVR Boards' package must be <= v1.6.11.
 
 v1.6.12 introduces some macro definitions that conflict with our macros and constants.
 
