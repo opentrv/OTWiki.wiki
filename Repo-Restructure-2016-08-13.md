@@ -20,4 +20,4 @@ Bruno and Damon
 
 Archive folder | Target repository
 ---------------|------------------
-opentrv/archive-20160813/docs | opentrv/docs
+opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
