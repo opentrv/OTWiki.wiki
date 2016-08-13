@@ -18,5 +18,6 @@ Bruno and Damon
 
 ## Mapping
 
-|| Archive folder || Target repository ||
-| opentrv/archive-20160813/docs | opentrv/docs |
+Archive folder | Target repository
+---------------|------------------
+opentrv/archive-20160813/docs | opentrv/docs
