@@ -27,7 +27,7 @@ opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
 ### Fork `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
 
 Created `opentrv/OpenTRV-Archive-20160813`
-Doing manual fork as per [http://blogs.atlassian.com/2013/07/git-upstreams-forks/](the Atlassian documentation).
+Doing manual fork as per [the Atlassian documentation](http://blogs.atlassian.com/2013/07/git-upstreams-forks/).
 
 ```
 git clone git@github.com:opentrv/OpenTRV-Archive-20160813.git
