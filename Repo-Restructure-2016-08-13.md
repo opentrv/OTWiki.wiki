@@ -325,6 +325,8 @@ git push
 
 Top-level README.txt copied from archive to all new projects.
 
+Top-level LICENSE file (Apache 2.0) copied from OTRadioLink to all new projects.
+
 ## TODO
 
-Fix licensing, READMEs, .project files.
+Fix .project file for OpenTRV-Java.
