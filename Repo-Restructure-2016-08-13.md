@@ -21,3 +21,20 @@ Bruno and Damon
 Archive folder | Target repository
 ---------------|------------------
 opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
+
+## Log
+
+### Fork `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
+
+Created `opentrv/OpenTRV-Archive-20160813`
+Doing manual fork as per [http://blogs.atlassian.com/2013/07/git-upstreams-forks/](the Atlassian documentation).
+
+```
+git clone git@github.com:opentrv/OpenTRV-Archive-20160813.git
+cd OpenTRV-Archive-20160813/
+git remote add upstream git@github.com:DamonHD/OpenTRV-Archive-20160813.git
+git fetch upstream
+git checkout master
+git merge upstream/master
+git push origin
+```
