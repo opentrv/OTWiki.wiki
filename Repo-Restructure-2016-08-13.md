@@ -320,3 +320,8 @@ git pull temp master
 git remote rm temp
 git push
 ```
+
+
+## TODO
+
+Fix licensing, READMEs, .project files.
