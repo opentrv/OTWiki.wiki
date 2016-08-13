@@ -80,3 +80,38 @@ git pull temp master
 git remote rm temp
 git push
 ```
+
+#### javasrc
+
+```
+git clone git@github.com:opentrv/javasrc.git
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-javasrc
+cd OpenTRV-Archive-20160813-javasrc/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter javasrc -- --all
+mkdir javasrc
+mv !(javasrc) javasrc
+git add .
+git status
+git commit -m "Filtered javasrc subdirectory"
+cd ../javasrc
+git remote add temp ../OpenTRV-Archive-20160813-javasrc/
+git pull temp master
+git remote rm temp
+cd ..
+cp -rf OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-java
+cd OpenTRV-Archive-20160813-java
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter java -- --all
+mkdir java
+mv !(java) java
+git add .
+git commit -m "Filtered java subdirectory"
+cd ../javasrc
+git remote add temp ../OpenTRV-Archive-20160813-java
+git pull temp master
+git remote rm temp
+git push
+```
