@@ -41,7 +41,7 @@ All top-level dirs containing > 1MB files:
 
 ## Log
 
-### Fork `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
+### Copy `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
 
 - Created `opentrv/OpenTRV-Archive-20160813`
 - Doing manual fork as per [the Atlassian documentation](http://blogs.atlassian.com/2013/07/git-upstreams-forks/):
@@ -54,4 +54,28 @@ git fetch upstream
 git checkout master
 git merge upstream/master
 git push origin
+```
+
+### Copy archive folder to individual repositories
+
+Folders will be copied while preserving history according to [this Pulse blog post](http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/)
+
+#### docs
+
+```
+git clone git@github.com:opentrv/docs.git
+cp -r OpenTRV-Archive-20160813/ OpenTRV-Archive-20160813-docs
+cd OpenTRV-Archive-20160813-docs/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter docs -- --all
+mkdir docs
+mv !(docs) docs
+git add .
+git commit -m "Filtered docs subdirectory"
+cd ../docs
+git remote add temp ../OpenTRV-Archive-20160813-docs/
+git pull temp master
+git remote rm temp
+git push
 ```
