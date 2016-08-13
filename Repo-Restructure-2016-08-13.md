@@ -22,7 +22,7 @@ Archive folder | Target repository
 ---------------|------------------
 opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
 opentrv/OpenTRV-Archive-20160813/javasrc + /java | opentrv/javasrc
-opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty | opentrv/Arduino-V0p2
+opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty + /util | opentrv/Arduino-V0p2
 opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/PICAXE-V0p09
 opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/mechanics
 
@@ -30,13 +30,13 @@ opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/mechanics
 All top-level dirs containing > 1MB files:
 
 * 3rdParty (1 file)
-* Arduino (shard)
-* certs
-* docs (shard)
-* java (shard)
-* javasrc (shard)
-* mechanics (shard)
-* PICAXE (shard)
+* Arduino 
+* certs (shard?)
+* docs
+* java
+* javasrc
+* mechanics
+* PICAXE
 * util (1 file)
 
 ## Log
