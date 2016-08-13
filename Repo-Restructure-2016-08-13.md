@@ -21,6 +21,8 @@ Bruno and Damon
 Archive folder | Target repository
 ---------------|------------------
 opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
+opentrv/OpenTRV-Archive-20160813/javasrc | opentrv/javasrc
+opentrv/OpenTRV-Archive-20160813/Arduino | opentrv/Arduino-V0p2
 
 ## Log
 
