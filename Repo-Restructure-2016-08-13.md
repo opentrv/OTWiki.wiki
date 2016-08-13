@@ -223,3 +223,23 @@ git pull temp master
 git remote rm temp
 git push
 ```
+
+#### OpenTRV-standards
+
+```
+git clone git@github.com:opentrv/OpenTRV-standards.git
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-standards
+cd OpenTRV-Archive-20160813-standards/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter standards -- --all
+mkdir standards
+mv !(standards) standards
+git add .
+git commit -m "Filtered standards subdirectory"
+cd ../OpenTRV-standards/
+git remote add temp ../OpenTRV-Archive-20160813-standards/
+git pull temp master
+git remote rm temp
+git push
+```
