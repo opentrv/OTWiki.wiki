@@ -26,7 +26,7 @@ opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty + /certs + /util | opentrv/
 opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/OpenTRV-PICAXE-V0p09
 opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/OpenTRV-mechanics
 opentrv/OpenTRV-Archive-20160813/standards | opentrv/OpenTRV-standards
-opentrv/OpenTRV-Archive-20160813/<everythingelse> | opentrv/OpenTRV-misc
+opentrv/OpenTRV-Archive-20160813/_everythingelse_ | opentrv/OpenTRV-misc
 
 All top-level dirs containing > 1MB files:
 
