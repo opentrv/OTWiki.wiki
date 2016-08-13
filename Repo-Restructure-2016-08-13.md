@@ -26,15 +26,15 @@ opentrv/OpenTRV-Archive-20160813/Arduino | opentrv/Arduino-V0p2
 
 All top-level dirs containing > 1MB files:
 
-3rdParty (1 file)
-Arduino
-certs
-docs
-java
-javasrc
-mechanics
-PICAXE
-util (1 file)
+* 3rdParty (1 file)
+* Arduino
+* certs
+* docs
+* java
+* javasrc
+* mechanics
+* PICAXE
+* util (1 file)
 
 ## Log
 
