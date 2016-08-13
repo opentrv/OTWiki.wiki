@@ -22,7 +22,7 @@ Archive folder | Target repository
 ---------------|------------------
 opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
 opentrv/OpenTRV-Archive-20160813/javasrc + /java | opentrv/javasrc
-opentrv/OpenTRV-Archive-20160813/Arduino | opentrv/Arduino-V0p2
+opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty | opentrv/Arduino-V0p2
 opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/PICAXE-V0p09
 opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/mechanics
 
