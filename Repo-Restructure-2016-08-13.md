@@ -24,6 +24,8 @@ opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
 opentrv/OpenTRV-Archive-20160813/javasrc + /java | opentrv/javasrc
 opentrv/OpenTRV-Archive-20160813/Arduino | opentrv/Arduino-V0p2
 opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/PICAXE-V0p09
+opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/mechanics
+
 
 All top-level dirs containing > 1MB files:
 
@@ -33,7 +35,7 @@ All top-level dirs containing > 1MB files:
 * docs (shard)
 * java (shard)
 * javasrc (shard)
-* mechanics
+* mechanics (shard)
 * PICAXE (shard)
 * util (1 file)
 
