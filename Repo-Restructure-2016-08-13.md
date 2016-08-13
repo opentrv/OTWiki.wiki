@@ -115,6 +115,8 @@ git remote rm temp
 git push
 ```
 
+DHD note: BG copied in .project (etc) files, DHD had to edit project name therein to avoid checking out under the wrong name.  Eclipse still shows a red ! on the project so will need some more TLC.
+
 #### OpenTRV-Arduino-V0p2
 
 ```
