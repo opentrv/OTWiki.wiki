@@ -23,17 +23,18 @@ Archive folder | Target repository
 opentrv/OpenTRV-Archive-20160813/docs | opentrv/docs
 opentrv/OpenTRV-Archive-20160813/javasrc + /java | opentrv/javasrc
 opentrv/OpenTRV-Archive-20160813/Arduino | opentrv/Arduino-V0p2
+opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/PICAXE-V0p09
 
 All top-level dirs containing > 1MB files:
 
 * 3rdParty (1 file)
-* Arduino
+* Arduino (shard)
 * certs
-* docs
-* java
-* javasrc
+* docs (shard)
+* java (shard)
+* javasrc (shard)
 * mechanics
-* PICAXE
+* PICAXE (shard)
 * util (1 file)
 
 ## Log
