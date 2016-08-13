@@ -1,12 +1,9 @@
 ## Aims
 
-1) Preserve all history for legal and technical purposes.
-
-2) Move primary repo from DamonHD to opentrv.
-
-3) Separate bulky docs (esp presentations) from code.
-
-4) Optional: create grown-up new repo for TRV2.0 CE-stampable product.
+1. Preserve all history for legal and technical purposes.
+2. Move primary repo from DamonHD to opentrv.
+3. Separate bulky docs (esp presentations) from code.
+4. Optional: create grown-up new repo for TRV2.0 CE-stampable product.
 
 ## People
 
@@ -14,4 +11,12 @@ Bruno and Damon
 
 ## Initial Plan
 
+1. Renamed the `DamonHD/OpenTRV` repository to `DamonHD/OpenTRV-Archive`
+2. Fork `DamonHD/OpenTRV-Archive` to `opentrv/archive-20160813`
+3. Copy folders in `opentrv/archive-20160813` to individual repositories in `opentrv` as per the mapping below
+4. Update the `README` in `DamonHD/OpenTrv-Archive` to notify of the change and point users to `opentrv`
 
+## Mapping
+
+|| Archive folder || Target repository ||
+| opentrv/archive-20160813/docs | opentrv/docs |
