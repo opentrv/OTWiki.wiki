@@ -12,7 +12,7 @@ Bruno and Damon
 ## Initial Plan
 
 1. Rename the `DamonHD/OpenTRV` repository to `DamonHD/OpenTRV-Archive-20160813`
-2. Fork `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
+2. Copy `DamonHD/OpenTRV-Archive-20160813` to `opentrv/OpenTRV-Archive-20160813`
 3. Copy folders in `opentrv/OpenTRV-Archive-20160813` to individual repositories in `opentrv` as per the mapping below
 4. Update the `README` in `DamonHD/OpenTrv-Archive-20160813` to notify of the change and point users to `opentrv`
 
