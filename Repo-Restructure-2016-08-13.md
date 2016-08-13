@@ -321,6 +321,9 @@ git remote rm temp
 git push
 ```
 
+## README and LICENCEs
+
+Top-level README.txt copied from archive to all new projects.
 
 ## TODO
 
