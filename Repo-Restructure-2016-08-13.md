@@ -181,3 +181,25 @@ git remote tm temp
 git remote rm temp
 git push
 ```
+
+#### OpenTRV-PICAXE-V0p09
+
+```
+git clone git@github.com:opentrv/OpenTRV-PICAXE-V0p09.git
+cp OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-picaxe
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-picaxe
+cd OpenTRV-Archive-20160813-picaxe/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory PICAXE -- --all
+git filter-branch --subdirectory-filter PICAXE -- --all
+mkdir PICAXE
+mv !(PICAXE) PICAXE
+git add .
+git commit -m "Filtered PICAXE subdirectory"
+cd ../OpenTRV-PICAXE-V0p09/
+git remote add temp ../OpenTRV-Archive-20160813-picaxe/
+git pull temp master
+git remote rm temp
+git push
+```
