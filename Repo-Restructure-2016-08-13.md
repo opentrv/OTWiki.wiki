@@ -61,7 +61,7 @@ git push origin
 
 Folders will be copied while preserving history according to [this Pulse blog post](http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/)
 
-#### docs
+#### OpenTRV-docs
 
 ```
 git clone git@github.com:opentrv/docs.git
@@ -81,7 +81,7 @@ git remote rm temp
 git push
 ```
 
-#### javasrc
+#### OpenTRV-java
 
 ```
 git clone git@github.com:opentrv/javasrc.git
@@ -93,7 +93,6 @@ git filter-branch --subdirectory-filter javasrc -- --all
 mkdir javasrc
 mv !(javasrc) javasrc
 git add .
-git status
 git commit -m "Filtered javasrc subdirectory"
 cd ../javasrc
 git remote add temp ../OpenTRV-Archive-20160813-javasrc/
@@ -112,6 +111,71 @@ git commit -m "Filtered java subdirectory"
 cd ../javasrc
 git remote add temp ../OpenTRV-Archive-20160813-java
 git pull temp master
+git remote rm temp
+git push
+```
+
+#### OpenTRV-Arduino-V0p2
+
+```
+git clone git@github.com:opentrv/opentrv-OpenTRV-Arduino-V0p2.git
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-arduino
+cd OpenTRV-Archive-20160813-arduino/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter Arduino -- --all
+mkdir Arduino
+mv !(Arduino) Arduino
+git add .
+git commit -m "Filtered Arduino subdirectory"
+ls ..
+cd ../opentrv-OpenTRV-Arduino-V0p2/
+git remote add temp ../OpenTRV-Archive-20160813-arduino/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-3rdparty
+cd OpenTRV-Archive-20160813-3rdparty/
+git remote rm upstrea
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter 3rdParty -- --all
+mkdir 3rdParty
+mv !(3rdParty) 3rdParty
+git add .
+git commit -m "Filtered 3rdParty subdirectory"
+cd ../opentrv-OpenTRV-Arduino-V0p2/
+git remote add temp ../OpenTRV-Archive-20160813-3rdparty/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-certs
+cd OpenTRV-Archive-20160813-certs/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter certs -- --all
+mkdir certs
+mv !(certs) certs
+git add .
+git commit -m "Filtered certs subdirectory"
+cd ../opentrv-OpenTRV-Arduino-V0p2/
+git remote add temp ../OpenTRV-Archive-20160813-certs/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-util
+cd OpenTRV-Archive-20160813-util
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter util -- --all
+mkdir util
+mv !(util) util
+git add .
+git commit -m "Filtered util subdirectory"
+cd ../opentrv-OpenTRV-Arduino-V0p2/
+git remote add temp ../OpenTRV-Archive-20160813-util/
+git pull temp master
+git remote tm temp
 git remote rm temp
 git push
 ```
