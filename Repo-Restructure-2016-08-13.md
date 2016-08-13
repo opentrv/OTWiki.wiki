@@ -243,3 +243,80 @@ git pull temp master
 git remote rm temp
 git push
 ```
+
+#### OpenTRV-misc
+
+```
+git clone git@github.com:opentrv/OpenTRV-misc.git
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-3d
+cd OpenTRV-Archive-20160813-3d
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter 3D -- --all
+mkdir 3D
+mv !(3D) 3D
+git add .
+git commit -m "Filtered 3D subdirectory"
+cd ../OpenTRV-misc/
+git remote add temp ../OpenTRV-Archive-20160813-3d
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-mqtt
+cd OpenTRV-Archive-20160813-mqtt/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter MQTT -- --all
+mkdir MQTT
+mv !(MQTT) MQTT
+git add .
+git commit -m "Filtered MQTT subdirectory"
+cd ../OpenTRV-misc/
+git remote add temp ../OpenTRV-Archive-20160813-mqtt/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-interop
+cd OpenTRV-Archive-20160813-interop/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter interop -- --all
+mkdir interop
+mv !(interop) interop
+git add .
+git commit -m "Filtered interop subdirectory"
+cd ../OpenTRV-misc/
+git remote add temp ../OpenTRV-Archive-20160813-interop/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-testout
+cd OpenTRV-Archive-20160813-testout/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter testout -- --all
+mkdir testout
+mv !(testout) testout
+git add .
+git commit -m "Filtered testout subdirectory"
+cd ../OpenTRV-misc/
+git add temp ../OpenTRV-Archive-20160813-testout/
+git remote add temp ../OpenTRV-Archive-20160813-testout/
+git pull temp master
+git remote rm temp
+cd ..
+cp -r OpenTRV-Archive-20160813 OpenTRV-Archive-20160813-testscripts
+cd OpenTRV-Archive-20160813-testscripts/
+git remote rm upstream
+git remote rm origin
+git filter-branch --subdirectory-filter testscripts -- --all
+mkdir testscripts
+mv !(testscripts) testscripts
+git add .
+git commit -m "Filtered testscripts subdirectory"
+cd ../OpenTRV-misc/
+git remote add temp ../OpenTRV-Archive-20160813-testscripts/
+git pull temp master
+git remote rm temp
+git push
+```
