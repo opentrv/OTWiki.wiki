@@ -11,3 +11,6 @@
 ## People
 
 Bruno and Damon
+
+## Initial Plan
+
