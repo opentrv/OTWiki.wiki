@@ -20,13 +20,13 @@ Bruno and Damon
 
 Archive folder | Target repository
 ---------------|------------------
-opentrv/OpenTRV-Archive-20160813/docs | opentrv/OpenTRV-docs
-opentrv/OpenTRV-Archive-20160813/javasrc + /java | opentrv/OpenTRV-java
-opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty + /certs + /util | opentrv/OpenTRV-Arduino-V0p2
-opentrv/OpenTRV-Archive-20160813/PICAXE | opentrv/OpenTRV-PICAXE-V0p09
-opentrv/OpenTRV-Archive-20160813/mechanics | opentrv/OpenTRV-mechanics
-opentrv/OpenTRV-Archive-20160813/standards | opentrv/OpenTRV-standards
-opentrv/OpenTRV-Archive-20160813/_everythingelse_ | opentrv/OpenTRV-misc
+opentrv/OpenTRV-Archive-20160813/docs | [opentrv/OpenTRV-docs](https://github.com/opentrv/OpenTRV-docs)
+opentrv/OpenTRV-Archive-20160813/javasrc + /java | [opentrv/OpenTRV-java](https://github.com/opentrv/OpenTRV-Java)
+opentrv/OpenTRV-Archive-20160813/Arduino + /3rdParty + /certs + /util | [opentrv/OpenTRV-Arduino-V0p2](https://github.com/opentrv/OpenTRV-Arduino-V0p2)
+opentrv/OpenTRV-Archive-20160813/PICAXE | [opentrv/OpenTRV-PICAXE-V0p09](https://github.com/opentrv/OpenTRV-PICAXE-V0p09)
+opentrv/OpenTRV-Archive-20160813/mechanics | [opentrv/OpenTRV-mechanics](https://github.com/opentrv/OpenTRV-mechanics)
+opentrv/OpenTRV-Archive-20160813/standards | [opentrv/OpenTRV-standards](https://github.com/opentrv/OpenTRV-standards)
+opentrv/OpenTRV-Archive-20160813/_everythingelse_ | [opentrv/OpenTRV-misc](https://github.com/opentrv/OpenTRV-misc)
 
 All top-level dirs containing > 1MB files:
 
