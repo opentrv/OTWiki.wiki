@@ -24,7 +24,7 @@ and was tested using:
 - Git (optional)
 
 ## Setting Up The Toolchain
-Note that you must install the latest FTDI drivers if required (e.g. on Windows or Mac?), or create the appropriate udev rule on Linux. Not included in this document, but easy to find.
+Note that you must install the latest FTDI VCOM drivers if required (e.g. on Windows or Mac?), or create the appropriate udev rule on Linux. Not included in this document, but easy to find.
 
 ### The Arduino IDE
 - Install the latest Arduino IDE from arduino.cc/downloads.
