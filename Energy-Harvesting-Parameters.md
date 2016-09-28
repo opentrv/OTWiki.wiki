@@ -44,7 +44,7 @@ where:
 - tx = design temperature in C
 
 1000 * 2^((65 - 25) / 10) = 16000
-
+```
 Not enough but supercaps with a longer life do exist.
 
 # Energy harvesting
