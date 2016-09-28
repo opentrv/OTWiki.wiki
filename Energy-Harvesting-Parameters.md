@@ -50,3 +50,6 @@ Not enough but supercaps with a longer life do exist.
 # Energy harvesting
 To be done
 
+# Links
+https://en.wikipedia.org/wiki/Supercapacitor
+https://www.researchgate.net/publication/261028996_Study_of_Supercapacitor_Aging_and_Lifetime_Estimation_According_to_Voltage_Temperature_and_RMS_Current
