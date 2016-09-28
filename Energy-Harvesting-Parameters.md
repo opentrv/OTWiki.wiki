@@ -8,6 +8,9 @@ Energy harvesting parameters based on measurements off TRV1.0
 - Room lit 20% of the time.
 - PV cell efficiency ~10%.
 
+### Previous estimates/calcs
+http://www.earth.org.uk/OpenTRV-archive.html#energyharvesting
+
 ## Energy consumption
 - Motor consumption for complete extension and retraction: 7.1J@2.5V
     - Based on integrating an example motor consumption curve, measured with TRV on a radiator valve.
