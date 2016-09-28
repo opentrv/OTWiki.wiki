@@ -4,6 +4,7 @@ A list of bugs that we'd like help solving.
     - Seems especially problematic for longer (16+?) blocks of characters such as setting a key
     - Have tried to ensure no sleeping or other fiddling with CPU clock during UART operation
     - Seems to apply to a few % of REV7, REV10 boards at least
+    - It has been possible to load a large (30KB) app over serial with the bootloader.
 - ~~Failure to program ATMega328p EEPROM on long (>8 bytes?) writes.~~
     - Solved. Details can be found [here](https://github.com/opentrv/OTWiki/wiki/Key-Amnesia-Investigation)
 - SIM900 cannot restart PDP context if it loses signal while connected to GPRS.
