@@ -53,3 +53,5 @@ To be done
 # Links
 https://en.wikipedia.org/wiki/Supercapacitor
 https://www.researchgate.net/publication/261028996_Study_of_Supercapacitor_Aging_and_Lifetime_Estimation_According_to_Voltage_Temperature_and_RMS_Current
+
+Useful life at 20C >10Y: http://uk.rs-online.com/web/p/products/1135876/
