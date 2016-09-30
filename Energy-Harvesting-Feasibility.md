@@ -50,7 +50,7 @@ where:
 ```
 Not enough but supercaps with a longer life do exist.
 
-# Energy harvesting
+# PV-cell feasibility
 A rough feasibility test for running a TRV1.0 off a photo-voltaic cell.
 
 ## Assumptions
