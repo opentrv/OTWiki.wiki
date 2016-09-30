@@ -50,6 +50,26 @@ where:
 ```
 Not enough but supercaps with a longer life do exist.
 
+## Experimental results
+### Method
+1. Capacitor charged to 2.7 V using benchtop PSU.
+1. Capacitor removed from PSU and hooked up to REV7 with:
+    - Valve attached.
+    - DMM measuring voltage across power rails.
+    - Motor consumption test firmware (Constantly runs motor from endstop to endstop while powered).
+1. REV7 run until DMM measured 2.2 V, counting the number of strokes.
+1. Repeat a few times to get a rough average.
+
+### Results and Notes
+| Capacity (F) | % stroke | Notes |
+| --- | --- | --- |
+| 5 |  150 - 200 | Depending on whether starting on up or down stroke + motor can be driven below cutoff V |
+|15 | 300 - 500 | Accidentally shorted the cap so may have been damaged. |
+
+- The results fit the above calculation.
+- Self discharge seems high (0.01 V drop took > 30 secs with DMM attached). Worth investigating further.
+- TRV1.0 body does not seem stiff enough. This probably has an effect on motor efficiency as well.
+
 # PV-cell feasibility
 A rough feasibility test for running a TRV1.0 off a photo-voltaic cell.
 
