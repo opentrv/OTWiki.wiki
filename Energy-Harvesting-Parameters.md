@@ -5,7 +5,7 @@ Energy harvesting parameters based on measurements off TRV1.0
 - 90000 hr product lifetime (10 years).
 - Top area ~20 cm^2 (based on a wild guess that the top is 5 cm in diameter).
 - Room lit to 50 lux.
-- Room lit 30% of the time.
+- Room lit 20% of the time.
 - PV cell efficiency ~10%.
 
 ### Previous estimates/calcs
@@ -57,7 +57,7 @@ A rough feasibility test for running a TRV1.0 off a photo-voltaic cell.
 | Assumption | Symbol | Value | Unit | Comments |
 | --- | --- | --- | --- | --- |
 | PV-cell area | A | 1.9e-3 | m^2 | Based on TRV1.0 cap size (5cm diameter circle) |
-| Room lit duty-cycle | D | 0.3 | n/a | Based on hallway. Ask DHD |
+| Room lit duty-cycle | D | 0.2 | n/a | Based on hallway. Ask DHD |
 | Required energy | W | 20 | J | 400% valve travel + some extra |
 | Room Illuminance | Ev | 50 | lx | Estimate from DHD  |
 | Luminous Efficiency | ne | 0.5 | n/a | Pessimistic estimate. Should be between  about 0.02 and 0.2 for most home lighting. |
@@ -120,9 +120,9 @@ Therefore, using (3) and (4):
 ### Usable Power Harvested From Light
 Using equation (3) with above assumptions
 ```
-P = (50 * 1.9e-3) * ((0.1 * 0.7) / 0.5) * 0.3
-P = 95e-3 * 0.14 * 0.3
-P = 4e-3 W or 4 mW
+P = (50 * 1.9e-3) * ((0.1 * 0.7) / 0.5) * 0.2
+P = 95e-3 * 0.14 * 0.2
+P = 2.7e-3 W or 2.7 mW
 ```
 
 ### Average Power Required
