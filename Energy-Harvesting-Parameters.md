@@ -51,10 +51,93 @@ where:
 Not enough but supercaps with a longer life do exist.
 
 # Energy harvesting
-To be done
+A rough feasibility test for running a TRV1.0 off a photo-voltaic cell.
+
+## Assumptions
+| Assumption | Symbol | Value | Unit | Comments |
+| --- | --- | --- | --- | --- |
+| PV-cell area | A | 1.9e-3 | m^2 | Based on TRV1.0 cap size (5cm diameter circle) |
+| Room lit duty-cycle | D | 0.3 | n/a | Based on hallway. Ask DHD |
+| Required energy | W | 20 | J | 400% valve travel + some extra |
+| Room Illuminance | Ev | 50 | lx | Estimate from DHD  |
+| Luminous Efficiency | ne | 0.5 | n/a | Pessimistic estimate. Should be between  about 0.02 and 0.2 for most home lighting. |
+| PV-cell Efficiency | npv | 0.1 | n/a | Estimate from DHD |
+| MPPT Efficiency | nb | 0.7 | n/a | Estimate based on ADP5090 datasheet |
+
+## Other symbols used
+| Property | Symbol | Unit |
+| --- | --- | --- |
+| Irradiance | Ee | W/m^2 |
+| Irradiant Power | Pr | W |
+| Usable power after losses | P | W |
+| Average power consumption | Pw | W |
+| Seconds in a day | T | s |
+
+## Equations
+### Usable Power Harvested From Light
+Calculation of the power we can get from ambient lighting.
+
+Estimate of the irradiance from the illuminance:
+```
+Ee = Ev / ne    (1)
+```
+
+Power irradiated onto a given area:
+```
+Pr = Ee * A
+therefore by substituting Ee:
+Pr = (Ev * A) / ne    (2)
+```
+
+Power we can extract is therefore irradiated power multiplied by PV-cell and MPPT efficiencies, and the lights on duty cycle:
+```
+P = Pr * npv * nb
+Substituting (2)
+P = (Ev * A) * ((npv * nb) / ne) * D   (3)
+```
+
+### Average Power Required
+Calculation of the average power required over a day.
+
+```
+W = Pw * T
+where T is the number of seconds in a day (60^2 * 24 = 86400)
+
+Therefore:
+Pw = W / T (4)
+```
+
+### Final Equation
+In order for the device to run all day, P must be greater than Pw
+
+Therefore, using (3) and (4):
+```
+(Ev * A) * ((npv * nb) / ne) * D > W / T
+
+```
+
+## Calculation
+### Usable Power Harvested From Light
+Using equation (3) with above assumptions
+```
+P = (50 * 1.9e-3) * ((0.1 * 0.7) / 0.5) * 0.3
+P = 95e-3 * 0.14 * 0.3
+P = 4e-3 W or 4 mW
+```
+
+### Average Power Required
+Using equation (4) with above assumptions:
+```
+Pw = 20 / 86400
+Pw = 232e-6 W or 232 uW
+```
+
+## Conclusion
+All the numbers are based on estimates, but it seems worth further investigation.
 
 # Links
 https://en.wikipedia.org/wiki/Supercapacitor
 https://www.researchgate.net/publication/261028996_Study_of_Supercapacitor_Aging_and_Lifetime_Estimation_According_to_Voltage_Temperature_and_RMS_Current
+http://www.analog.com/media/en/technical-documentation/data-sheets/ADP5090.pdf
 
 Useful life at 20C >10Y: http://uk.rs-online.com/web/p/products/1135876/
