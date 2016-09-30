@@ -158,9 +158,12 @@ All the numbers are based on estimates, but it seems worth further investigation
 # Links
 https://en.wikipedia.org/wiki/Supercapacitor
 https://www.researchgate.net/publication/261028996_Study_of_Supercapacitor_Aging_and_Lifetime_Estimation_According_to_Voltage_Temperature_and_RMS_Current
+
+Useful life at 20C >10Y: http://uk.rs-online.com/web/p/products/1135876/
+
 http://www.analog.com/media/en/technical-documentation/data-sheets/ADP5090.pdf
 
 Photovoltaic Sample-and-Hold Circuit Enabling
 MPPT Indoors for Low-Power Systems http://eprints.soton.ac.uk/272832/1/PV%20Journal.pdf
 
-Useful life at 20C >10Y: http://uk.rs-online.com/web/p/products/1135876/
+http://www.linear.com/solutions/1786
