@@ -1,7 +1,7 @@
 Energy harvesting parameters based on measurements off TRV1.0
 
 # Constants and Estimates
-## Design parameters *(get Damon to check these!)*
+## Design parameters
 - 90000 hr product lifetime (10 years).
 - Top area ~20 cm^2 (based on a wild guess that the top is 5 cm in diameter).
 - Room lit to 50 lux.
