@@ -166,4 +166,9 @@ http://www.analog.com/media/en/technical-documentation/data-sheets/ADP5090.pdf
 Photovoltaic Sample-and-Hold Circuit Enabling
 MPPT Indoors for Low-Power Systems http://eprints.soton.ac.uk/272832/1/PV%20Journal.pdf
 
+http://www.digikey.co.uk/en/articles/techzone/2015/feb/specialized-ics-pv-cells-enable-energy-harvesting-from-indoor-lighting
+
+Small PV speced at 200lx (Sanyo AM-1454CA) http://uk.rs-online.com/web/p/photovoltaic-solar-panels/6646762/
+
+
 http://www.linear.com/solutions/1786
