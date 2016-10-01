@@ -154,7 +154,7 @@ Pw = 232e-6 W or 232 uW
 
 ## Example Circuit
 
-Simple, not efficient (non-MPPT, discarding power above 2.7V, significant forward loss and reverse leakage through the blocking diode, use of multiple cells makes partial shading problematic):
+Simple, not optimal/efficient (non-MPPT, discarding power above 2.7V, significant forward loss and reverse leakage with the blocking diode, use of multiple cells in the PV makes partial shading problematic):
 
 Ki-CAD: http://www.earth.org.uk/OpenTRV/circuitFragments/201610-V0p2-SimplePVPower/
 
