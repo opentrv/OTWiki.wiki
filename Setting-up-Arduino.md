@@ -25,16 +25,18 @@ There are a couple of libraries that are needed to work on the OpenTRV firmware,
 
 To get the libraries, download the following two zip files:
 
-* [OTRadioLink](https://github.com/opentrv/OTRadioLink/blob/TRV1.5-rv1-gE-20160919/OTRadioLink.zip)  
-* [OTAESGCM](https://github.com/opentrv/OTAESGCM/blob/TRV1.5-rv1-gE-20160919/OTAESGCM.zip)
+* [OTRadioLink](https://github.com/opentrv/OTRadioLink/raw/TRV1.5-rv1-gE-20160919/OTRadioLink.zip)  
+* [OTAESGCM](https://github.com/opentrv/OTAESGCM/raw/TRV1.5-rv1-gE-20160919/OTAESGCM.zip)
 
 And then in the Arduino IDE, go to "*Sketch*" -> "*Include Library*" -> "*Add .ZIP Library...*" and select the OTRadioLink.zip file you just downloaded. Repeat that for the OTAESGCM.zip.
 
 Finally, from a terminal window (or using your favourite Git client) get the matching firmware:
 
-``` git clone https://github.com/opentrv/OpenTRV-Arduino-V0p2.git
+``` bash
+git clone https://github.com/opentrv/OpenTRV-Arduino-V0p2.git
 cd OpenTRV-Arduino-V0p2
 git checkout tags/TRV1.5-rv1-gE-20160919
 ```
+
 
 The main Arduino Sketch in there that you can open in the IDE can be found in the folder *Arduino/V0p2_Main/* and is alled "V0p2_Main.ino".
