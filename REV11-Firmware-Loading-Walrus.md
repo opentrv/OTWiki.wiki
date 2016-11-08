@@ -26,10 +26,12 @@ Head  over to the Arduino IDE now, and bring up the Serial Monitor. Make sure th
 
 If the Hub already has a firmware on it, the console might show some garbage at the top as the board resets, but should then show a reassuring welcome banner and start spitting out some data:
 
-> OpenTRV: board V0.2 REV11 2016/Nov/06 21:19:41
-> =F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
-> =F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
-> =F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
+``` text
+OpenTRV: board V0.2 REV11 2016/Nov/06 21:19:41
+=F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
+=F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
+=F@22C1;T17 8 W255 0 F255 0 W255 0 F255 0;C5
+```
 
 If it doesn't have any firmware on it yet, that's fine too - we'll do that next.
 
@@ -50,6 +52,7 @@ That's all the configuration that is required. Click the "Tick" button on the to
 You should see a whole bunch of compiler output, and the last couple of lines should  be something like this (the actual numbers might vary slightly):
 
 > Sketch uses 25,932 bytes (80%) of program storage space. Maximum is 32,256 bytes.
+>
 > Global variables use 1,169 bytes of dynamic memory.
 
 Now you're ready to upload this firmware to the board. Just click the little right-arrow button on the toolbar. That will compile the sketch again, and then start the avrdude uplooad progress, which could take a minute or two.
@@ -59,8 +62,10 @@ If it's all works as hoped, it should end with:
 
 Connect the serial monitor again now, and you should see the banner message again, but with the current dated version.
 
-> OpenTRV: board V0.2 REV11 2016/Nov/07 22:44:35
-> =F@21CC;T17 23 W255 0 F255 0 W255 0 F255 0;C5
-> =F@21CC;T17 23 W255 0 F255 0 W255 0 F255 0;C5
+``` text
+OpenTRV: board V0.2 REV11 2016/Nov/07 22:44:35
+=F@21CC;T17 23 W255 0 F255 0 W255 0 F255 0;C5
+=F@21CC;T17 23 W255 0 F255 0 W255 0 F255 0;C5
+```
 
 Congratulations, you now have the OpenTRV firmare installed on the Secure Stats Hub.
