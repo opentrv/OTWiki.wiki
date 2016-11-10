@@ -10,9 +10,9 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="210mm"
-   height="297mm"
-   viewBox="0 0 744.09448819 1052.3622047"
+   width="182.71841mm"
+   height="236.36758mm"
+   viewBox="0 0 647.42747 837.52294"
    id="svg12524"
    version="1.1"
    inkscape:version="0.91 r13725"
@@ -20,6 +20,8 @@
    inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\trv-annotated.png"
    inkscape:export-xdpi="89.230003"
    inkscape:export-ydpi="89.230003">
+  <title
+     id="title13487">OpenTRV TRV Board Layout</title>
   <defs
      id="defs12526">
     <marker
@@ -226,16 +228,17 @@
     <marker
        inkscape:stockid="DotL"
        orient="auto"
-       refY="0.0"
-       refX="0.0"
+       refY="0"
+       refX="0"
        id="DotL"
        style="overflow:visible"
        inkscape:isstock="true">
       <path
          id="path7783"
-         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.0pt"
-         transform="scale(0.8) translate(7.4, 1)" />
+         d="m -2.5,-1 c 0,2.76 -2.24,5 -5,5 -2.76,0 -5,-2.24 -5,-5 0,-2.76 2.24,-5 5,-5 2.76,0 5,2.24 5,5 z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt"
+         transform="matrix(0.8,0,0,0.8,5.92,0.8)"
+         inkscape:connector-curvature="0" />
     </marker>
     <marker
        inkscape:isstock="true"
@@ -473,17 +476,21 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.66167079"
-     inkscape:cx="227.38402"
-     inkscape:cy="494.09407"
+     inkscape:zoom="0.9357438"
+     inkscape:cx="239.13658"
+     inkscape:cy="438.48719"
      inkscape:document-units="px"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="layer4"
      showgrid="false"
      inkscape:window-width="1920"
      inkscape:window-height="1027"
      inkscape:window-x="1272"
      inkscape:window-y="-8"
-     inkscape:window-maximized="1" />
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
   <metadata
      id="metadata12529">
     <rdf:RDF>
@@ -492,7 +499,15 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title>OpenTRV TRV Board Layout</dc:title>
+        <cc:license
+           rdf:resource="http://www.apache.org/licenses/LICENSE-2.0" />
+        <dc:date>10/11/2016</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Mark Hanford</dc:title>
+          </cc:Agent>
+        </dc:creator>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -500,7 +515,9 @@
      inkscape:label="Image"
      inkscape:groupmode="layer"
      id="layer1"
-     style="display:inline">
+     style="display:inline"
+     transform="translate(-80.273345,-75.643746)"
+     sodipodi:insensitive="true">
     <image
        y="135.37042"
        x="157.74649"
@@ -522,7 +539,8 @@
      inkscape:groupmode="layer"
      id="layer2"
      inkscape:label="Highlights"
-     style="display:inline">
+     style="display:inline"
+     transform="translate(-80.273345,-75.643746)">
     <path
        style="display:inline;fill:#ce0000;fill-opacity:0.19033233;stroke:#ff0000;stroke-width:1.99999964;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 335.41272,142.46133 94.21393,0 0,89.90954 -30.30458,-0.39973 -0.31181,24.24366 -63.59754,0 z"
@@ -590,7 +608,8 @@
      inkscape:groupmode="layer"
      id="layer3"
      inkscape:label="Pins"
-     style="display:inline">
+     style="display:inline"
+     transform="translate(-80.273345,-75.643746)">
     <path
        style="fill:#ffffc8;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker9689)"
        d="m 318.29762,756.1984 -7.74785,49.04073"
@@ -856,7 +875,10 @@
     </g>
     <g
        id="g5952"
-       transform="translate(-60.632674,4)">
+       transform="translate(-60.632674,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          style="display:inline;fill:#cccccc;fill-opacity:1;stroke:#000000;stroke-width:0.30000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect5584"
@@ -886,7 +908,10 @@
     </g>
     <g
        id="g10396"
-       transform="translate(17.575151,4)">
+       transform="translate(17.575151,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          ry="3.9143412"
          y="852.63135"
@@ -911,7 +936,10 @@
     </g>
     <g
        id="g5942"
-       transform="translate(18.0533,4.5652466)">
+       transform="translate(18.0533,4.5652466)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          ry="3.9143412"
          y="852.0661"
@@ -936,7 +964,10 @@
     </g>
     <g
        id="g10391"
-       transform="translate(17.250871,4)">
+       transform="translate(17.250871,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          style="display:inline;fill:#afc6e9;fill-opacity:1;stroke:#000000;stroke-width:0.30000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect5588"
@@ -961,7 +992,10 @@
     </g>
     <g
        id="g10214"
-       transform="translate(16.926543,4)">
+       transform="translate(16.926543,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          ry="3.9143412"
          y="852.63135"
@@ -986,7 +1020,10 @@
     </g>
     <g
        id="g10401"
-       transform="translate(18.118943,4)">
+       transform="translate(18.118943,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.30000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect5600"
@@ -1011,7 +1048,10 @@
     </g>
     <g
        id="g10406"
-       transform="translate(18.223832,4)">
+       transform="translate(18.223832,4)"
+       inkscape:export-filename="D:\Dev-Personal\OTWiki.wiki\img\hardware\g10406.png"
+       inkscape:export-xdpi="89.230003"
+       inkscape:export-ydpi="89.230003">
       <rect
          ry="3.9143412"
          y="852.63135"
@@ -1039,7 +1079,8 @@
      inkscape:groupmode="layer"
      id="layer4"
      inkscape:label="Labels"
-     style="display:inline">
+     style="display:inline"
+     transform="translate(-80.273345,-75.643746)">
     <rect
        rx="10.093128"
        style="display:inline;fill:#ffffff;fill-opacity:0.32326283;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
