@@ -180,3 +180,11 @@ Small PV speced at 200lx (Sanyo AM-1454CA) http://uk.rs-online.com/web/p/photovo
 
 
 http://www.linear.com/solutions/1786
+
+
+## Other energy sources
+
+RF, heat, water flow
+
+Flow: http://www.iop.org/resources/energy/index.html#.WCsXwwuekeo.email
+
