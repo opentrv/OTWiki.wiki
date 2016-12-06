@@ -14,7 +14,7 @@ OpenTRV: board V0.2 REV11 2016/Nov/07 22:44:35
 =F@21CC;T17 24 W255 0 F255 0 W255 0 F255 0;C5
 ```
 
-Press [Enter], and the hub should start sending back `>` every second or so to indicate it's waiting for commands. Note that all commands must be entered within a short time of one of these prompts appearing.
+Press [Enter], and the hub should start sending back `>` every two seconds or so to indicate it's waiting for commands. Note that all commands must be entered within a short time of one of these prompts appearing.
 
 Set a master encryption key by sending the command `K B` followed by 16 pairs of hexadecimal characters separated by spaces:
 
