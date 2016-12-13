@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
-## Web shop
+## General
 
-### Q: Where is the Web shop?
+### Q: Where is the web shop?
 
 A: https://myradbot.com/shop/
 
