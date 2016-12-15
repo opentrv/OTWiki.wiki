@@ -2,9 +2,19 @@
 
 ## General
 
-### Q: Where is the web shop?
+### Q: Where is ...?
 
-A: https://myradbot.com/shop/
+A:
+* Radbot web site https://myradbot.com
+* Radbot web shop https://myradbot.com/shop
+* Radbot forum https://forum.myradbot.com
+* OpenTRV web site http://opentrv.org.uk
+* OpenTRV mailing lists http://lists.opentrv.org.uk
+* Damon's OpenTRV pages http://www.earth.org.uk/open-source-programmable-thermostatic-radiator-valve.html
+
+### Q: What's the difference between Radbot and OpenTRV?
+
+A: OpenTRV is the name of the open source hardware and software project. Radbot is the consumer brand for OpenTRV devices, devised by higher beings not under the influence of ayahuasca.
 
 ### Q: What are the different types of boiler controllers?
 
