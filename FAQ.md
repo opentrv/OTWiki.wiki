@@ -2,6 +2,14 @@
 
 ## General
 
+### Q: What is Radbot?
+
+A: Radbot is a simple, cost-effective, retrofit replacement for traditional Thermostatic Radiator Valves (TRVs). It automatically controls heating by adjusting temperature levels based on whether or not somebody is in a room, helping to save you money and keep you warm and comfortable.
+
+### Q: How much can I really save?
+
+Actual energy savings will vary from user to user but it is estimated that with just the Radbot TRV installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the Radbot + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
+
 ### Q: Where is ...?
 
 A:
@@ -14,7 +22,7 @@ A:
 
 ### Q: What's the difference between Radbot and OpenTRV?
 
-A: OpenTRV is the name of the open source hardware and software project. Radbot is the consumer brand for OpenTRV devices, devised by higher beings not under the influence of ayahuasca.
+A: OpenTRV is the name of the open source hardware and software project. Radbot is the consumer brand for OpenTRV devices, devised by higher beings not under the influence of ayahuasca. OpenTRV Limited is the name of the company formed to move the needle on carbon saving, via Radbot and other means.
 
 ### Q: What are the different types of boiler controllers?
 
@@ -35,11 +43,3 @@ A stats hub is a REV11 device that can receive data from Radbots and pass it on 
 An internet gateway is the combination of a stats hub and a Raspberry Pi, plus software to communicate across the internet.
 
 The boiler controller will turn your boiler on and off in response to a call for heat from a Radbot. There are two types of boiler controller, a REV8 (without power supply built in hence needing an external power supply) and REV10 (with power supply built in, and capable of relaying stats via a plug in GPRS modem card also). Both of them have grey plastic enclosures.
-
-### Q: How much can I really save?
-
-Actual energy savings will vary from user to user but it is estimated that with just the Radbot TRV installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the Radbot + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
-
-### Q: What is Radbot?
-
-A: Radbot is a simple, cost-effective, retrofit replacement for traditional Thermostatic Radiator Valves (TRVs). It automatically controls heating by adjusting temperature levels based on whether or not somebody is in a room, helping to save you money and keep you warm and comfortable.
