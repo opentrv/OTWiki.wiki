@@ -35,7 +35,7 @@ A REV10 has a large orange box on the board containing a power supply, and so ca
 
 Both the REV8 and REV10s have RFM23B radio modules on board and so can communicate with Radbots. Both have the main function of turning a boiler on and off in response to a call for heat from one of the paired Radbots.
 
-REV8 schematic ("relay module"): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
+REV8 schematic ("relay module" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
 
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
@@ -43,7 +43,11 @@ REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Ard
 
 A: Radbot is the name of the device that you screw onto a radiator valve. The PCB that goes into it is known as a REV7, and the combination of a REV7 and the firmware and plastics is known as TRV1.5, meaning the latest version in the TRV1 product line.
 
+REV7 schematic ("valve" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
+
 A stats hub is a REV11 device that can receive data from Radbots and pass it on to other systems, such as a PC or a Raspberry Pi. With different firmware, a REV11 can also be a battery powered node that reports temperature, relative humidity etc. to a stats hub.
+
+REV11 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV11
 
 An internet gateway is the combination of a stats hub and a Raspberry Pi, plus software to communicate across the internet.
 
