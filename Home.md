@@ -12,4 +12,4 @@ Various tasks that people who want to contribute can work on.
 ## [Puzzling Long Term Bugs](https://github.com/opentrv/OTWiki/wiki/Puzzling-Long-Term-Bugs)
 A list of bugs that we'd like help solving.
 
-![system diagram](https://docs.google.com/drawings/d/16ABDekEMgI0cZZUsV_IvP6hnjZPuk8zYtylnaSSL8MA/pub?w=958&h=729)
+![system diagram](https://docs.google.com/drawings/d/15Hlo5ciptxnYyBMKqH2W-ZQKsyZBWqFJw3UMv7kmrfA/pub?w=911&h=505)
