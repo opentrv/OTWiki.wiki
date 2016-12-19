@@ -12,4 +12,5 @@ Various tasks that people who want to contribute can work on.
 ## [Puzzling Long Term Bugs](https://github.com/opentrv/OTWiki/wiki/Puzzling-Long-Term-Bugs)
 A list of bugs that we'd like help solving.
 
+## Hardware road map
 ![system diagram](https://docs.google.com/drawings/d/15Hlo5ciptxnYyBMKqH2W-ZQKsyZBWqFJw3UMv7kmrfA/pub?w=911&h=505)
