@@ -18,6 +18,7 @@ A:
 * Radbot forum https://forum.myradbot.com
 * OpenTRV web site http://opentrv.org.uk
 * OpenTRV mailing lists http://lists.opentrv.org.uk
+* OpenTRV AVR-based hardware/schematics: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware
 * Damon's OpenTRV pages http://www.earth.org.uk/open-source-programmable-thermostatic-radiator-valve.html
 
 ### Q: What's the difference between Radbot and OpenTRV?
@@ -33,6 +34,10 @@ A REV8 requires an external power supply, 5V to 12V, and has three buttons and t
 A REV10 has a large orange box on the board containing a power supply, and so can accept mains (220/240V) power. It also has connectors for an Arduino comaptible GPRS modem for use when you are not using an internet gateway and still want to have connectivity. There are no buttons and there is only one LED light on a REV10.
 
 Both the REV8 and REV10s have RFM23B radio modules on board and so can communicate with Radbots. Both have the main function of turning a boiler on and off in response to a call for heat from one of the paired Radbots.
+
+REV8 schematic ("relay module"): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
+
+REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
 ### Q: What's with all the different product names?
 
