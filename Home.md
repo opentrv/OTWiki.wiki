@@ -1,4 +1,4 @@
-Welcome to the OpenTRV wiki!
+##Welcome to the OpenTRV wiki!
 
 # [Recommended Tools](https://github.com/opentrv/OTWiki/wiki/Recommended-Tools)
 A list of tools we currently develop with.
