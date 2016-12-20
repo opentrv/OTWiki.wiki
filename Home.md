@@ -13,7 +13,7 @@ Various tasks that people who want to contribute can work on.
 A list of bugs that we'd like help solving.
 
 ## [Hardware - getting started](https://github.com/opentrv/OTWiki/wiki/Getting-Started)
-Got developer hardware? This is how to get going.
+Got developer hardware? This is how to get going. With pictures!
 
 
 ## Hardware road map
