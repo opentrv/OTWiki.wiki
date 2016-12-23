@@ -1,5 +1,6 @@
 #Welcome to the OpenTRV wiki!
 
+* [[FAQ]]
 * [[Recommended Tools]]
 * [[Where to find things]]
 * [[Things that need doing]]
