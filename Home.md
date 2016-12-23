@@ -1,6 +1,6 @@
 #Welcome to the OpenTRV wiki!
 
-## [Recommended Tools](https://github.com/opentrv/OTWiki/wiki/Recommended-Tools)
+## [[Recommended Tools|Recommended-Tools]]
 A list of tools we currently develop with.
 ## [Where to find things](https://github.com/opentrv/OTWiki/wiki/Where-to-find-things)
 Where to find the various software and hardware components of OpenTRV.
