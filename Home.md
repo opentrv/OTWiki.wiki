@@ -8,5 +8,5 @@
 * [[Hardware - getting started|Getting started]]
     * Got developer hardware? This is how to get going. With pictures!
 
-## Hardware road map
+## Development road map
 ![system diagram](https://docs.google.com/drawings/d/15Hlo5ciptxnYyBMKqH2W-ZQKsyZBWqFJw3UMv7kmrfA/pub?w=911&h=505)
