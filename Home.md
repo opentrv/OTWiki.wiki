@@ -1,6 +1,6 @@
 #Welcome to the OpenTRV wiki!
 
-* [[What is OpenTRV|FAQ]]
+* [[What is OpenTRV|FAQ#q-what-is-radbot]]
 * [[Recommended Tools]]
 * [[Where to find things]]
 * [[Things that need doing]]
