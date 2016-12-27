@@ -54,3 +54,9 @@ REV11 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Ard
 An internet gateway is the combination of a stats hub and a Raspberry Pi, plus software to communicate across the internet.
 
 The boiler controller will turn your boiler on and off in response to a call for heat from a Radbot. There are two types of boiler controller, a REV8 (without power supply built in hence needing an external power supply) and REV10 (with power supply built in, and capable of relaying stats via a plug in GPRS modem card also). Both of them have grey plastic enclosures.
+
+### Q: How do I change or fit a TRV such as Radbot?
+
+A: Radbot doesn't need any special tools, but here's a good guide to the process in general.
+
+http://www.diydoctor.org.uk/projects/thermostatic-radiator-valves.htm
