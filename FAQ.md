@@ -57,6 +57,6 @@ The boiler controller will turn your boiler on and off in response to a call for
 
 ### Q: How do I change or fit a TRV such as Radbot?
 
-A: Radbot doesn't need any special tools, but here's a good guide to the process in general.  Just treat Radbot like any other TRV valve head.
+A: Radbot doesn't need any special tools, but here's a good guide to the process in general.  Just treat Radbot like any other TRV head.
 
 http://www.diydoctor.org.uk/projects/thermostatic-radiator-valves.htm
