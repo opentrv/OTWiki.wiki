@@ -160,7 +160,7 @@ Ki-CAD: http://www.earth.org.uk/OpenTRV/circuitFragments/201610-V0p2-SimplePVPow
 
 ![schematic](http://www.earth.org.uk/OpenTRV/circuitFragments/201610-V0p2-SimplePVPower/20161001-snapshot.png)
 
-DHD201612: was not generating and maintaining sufficiently high voltage even without load.
+DHD201612: was not generating and maintaining sufficiently high voltage even without load, probably too much leakage in various of the diodes.
 
 ## Conclusion
 All the numbers are based on estimates, but it seems worth further investigation.
