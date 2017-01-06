@@ -8,8 +8,15 @@ The TRV1 board is the one found inside the actual TRV.
 
 ![Stats Hub](img/hardware/trv-annotated-full.png)
 
+## Boiler Controller (REV8)
+The Boiler Controller is used to control the central heating boiler, so that it can be turned on and off as the individual TRV devices request heat.
+
+![Boiler Controller](img/hardware/boiler_controller-annotated.png)
+![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
+
+
 ## Walrus (REV19)
 The Walrus is a development board used to connect to the other boards in order to upload
 new bootloaders and firmware to them, and to connect to the Secure Stats Hub over USB.
  
-![Stats Hub](img/hardware/walrus-annotated-full.png)
+![Walrus](img/hardware/walrus-annotated-full.png)

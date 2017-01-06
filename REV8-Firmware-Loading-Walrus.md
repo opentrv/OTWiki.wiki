@@ -1,7 +1,7 @@
 # Loading REV8 Firmware Using the Walrus
 ![The Walrus](img/firmware/walrus-connected-firmware.jpg  "The Walrus")
 
-The Walrus board is an all-in-one interface device to make it easy to flash firmware onto the various OpenTRV boards, and also to burn new bootloaderes onto them if necessary.
+The Walrus board is an all-in-one interface device to make it easy to flash firmware onto the various OpenTRV boards, and also to burn new bootloaders onto them if necessary.
 
 First, make sure you have [set up your Arduino environment](Setting-up-Arduino).
 
