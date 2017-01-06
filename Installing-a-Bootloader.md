@@ -1,0 +1,42 @@
+# Installing a Bootloader
+![The Walrus](img/firmware/walrus-connected.jpg  "The Walrus")
+
+To install a bootloader onto a device, you will need:
+
+* An ISP, which is a programmer. You can either buy a little USB programmer, or if you are familiar with Ardiuno, you can use the (somewhat more fiddly) [Arduino as an ISP](https://www.arduino.cc/en/Tutorial/ArduinoISP) method.
+* A Walrus board, to interface between the programmer and the OpenTRV devices.
+* avrdude, used to upload ROM and EEPROM data to the microcontrollers.
+* A copy of the bootloader hex file.
+
+
+## Connecting things up
+The exact process can vary a bit, depending on the target device...
+TODO: Add different instructions if powering the device not from USB?
+
+### Secure Stats Hub
+![The Secure Stats Hub](img/firmware/secure_stats_hub-connected.jpg  "The Secure Stats Hub")
+
+1. Remove any batteries from the Secure Stats Hub board.
+1. Connect the Secure Stats Hub to the Walrus using the 14-connector ribbon cable. Make sure that the cable is the correct way around, like in the image of the Walrus at the top, and the Stats Hub image here.
+1. Connect the small two-connector wires to JP1, which provide power to the stats hub from the Walrus. Again, observe the polarity - here yellow is VCC and green is GND.
+1. Make sure the power-enable jumper on the left-hand side of the Walrus is closed, joining the two pins. This enables the on-board regulator.
+1. Make sure the ISP Enable jumper is closed, so *is* joining the two pins.
+1. Make sure the I2C Ext Power jumper is joining the two pins on the 3.3V side.
+1. Connect the Walrus to your ISP with a small ribbon cable.
+1. Connect the Walrus to the your PC with a USB cable (for power to the boards)
+1. Connect the ISP to your PC with a USB cable.
+
+
+### Boiler Controller
+TODO: same picture as for the Stats Hub, but without the yellow and green wires)
+
+1. Connect the Boiler Controller to the Walrus using the 14-connector ribbon cable. Make sure that the cable is the correct way around, like in the image of the Walrus at the top, and the Boiler Controller image here.
+1. Make sure the power-enable jumper on the left-hand side of the Walrus is closed, joining the two pins. This enables the on-board regulator.
+1. Make sure the ISP Enable jumper is closed, so *is* joining the two pins.
+1. Make sure the I2C Ext Power jumper is joining the two pins on the 3.3V side.
+1. Connect the Walrus to your ISP with a small ribbon cable.
+1. Connect the Walrus to the your PC with a USB cable (for power to the boards)
+1. Connect the ISP to your PC with a USB cable.
+
+## Uploading the Bootloader
+TODO: confirm the steps to send a bootloader either using Arduino IDE or avrdude directly.
