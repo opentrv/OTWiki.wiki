@@ -39,4 +39,16 @@ TODO: same picture as for the Stats Hub, but without the yellow and green wires)
 1. Connect the ISP to your PC with a USB cable.
 
 ## Uploading the Bootloader
-TODO: confirm the steps to send a bootloader either using Arduino IDE or avrdude directly.
+
+The exact steps here may vary slightly depending on the ISP you are using. These are the steps if you are using one of the USB programmers.
+
+1. Start the Arduino IDE
+1. Make sure "Tools" > "Board" is set to "OpenTRV V0p2"
+1. From the "Tools" menu, change the "Programmer" setting near the bottom to match your ISP, in this case "USBtinyISP"
+1. Click "Tools" > "Burn Bootloader"
+
+There should be some output in the bottom of the IDE, finishing with 
+
+    avrdude done.  Thank you.
+
+You are now bootloaded, and ready to [Install some firmware](REV8-Firmware-Loading-Walrus)... 
