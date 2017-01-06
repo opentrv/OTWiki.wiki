@@ -41,6 +41,14 @@ REV8 schematic ("relay module" PDF): https://github.com/opentrv/OpenTRV-Arduino-
 
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
+### Q: What connectors are on each board and how do I connect to them for serial and burning a bootloader?
+
+A: Here's a start.
+
+REV1 has an FTDI conn
+
+
+
 ### Q: What's with all the different product names?
 
 A: Radbot is the name of the device that you screw onto a radiator valve. The PCB that goes into it is known as a REV7, and the combination of a REV7 and the firmware and plastics is known as TRV1.5, meaning the latest version in the TRV1 product line.
