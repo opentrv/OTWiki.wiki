@@ -45,7 +45,13 @@ REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Ard
 
 A: Here's a start.
 
-REV1 has an FTDI conn
+REV1, REV2 have an FTDI connector which talks to the board's hardware serial and can power the board with the right jumpers in place.  The AVR has to be bootloaded before insertion into the socket.
+
+REV7, REV8, REV11 use our IC2EXT connector V1, and you will probably want a dongle like this to talk serial and do In Circuit Programming (ie the AVR nned not be removed to have a bootloader installed):
+
+https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/201610-programming-dongle
+
+REV10 uses our IC2EXT connector V2, which can accept FTDI an ICP connectors directly, without a dongle.
 
 
 
