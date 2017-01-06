@@ -57,6 +57,8 @@ More on IC2EXT:
 
 https://github.com/opentrv/OpenTRV-standards/tree/master/standards/I2CEXT/tech-specs
 
+The Walrus board https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/walrus uses a CH340G chip to talk to the ATMega serially, and allows programmatic (via a GPIO line) switching between an ISP input (from a USBTiny programmer, for example) and the serial connection, and a variety of power options for the I2CEXT 14 and 20 pin connectors. Plus some breakout pins for monitoring what's going on - debugging, etc. This board was designed for our production testing and programming rigs.
+
 
 ### Q: What's with all the different product names?
 
