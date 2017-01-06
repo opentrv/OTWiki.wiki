@@ -33,7 +33,7 @@ A: There are two different ones: REV8 and REV10.
 
 A REV8 requires an external power supply, 5V to 12V, and has three buttons and three LED lights on the board.
 
-A REV10 has a large orange box on the board containing a power supply, and so can accept mains (220/240V) power. It also has connectors for an Arduino comaptible GPRS modem for use when you are not using an internet gateway and still want to have connectivity. There are no buttons and there is only one LED light on a REV10.
+A REV10 has a large orange box on the board containing a power supply, and so can accept mains (220/240V) power. It also has connectors for an Arduino compatible GPRS modem for use when you are not using an internet gateway and still want to have connectivity. There are no buttons and there is only one LED light on a REV10.
 
 Both the REV8 and REV10s have RFM23B radio modules on board and so can communicate with Radbots. Both have the main function of turning a boiler on and off in response to a call for heat from one of the paired Radbots.
 
@@ -47,7 +47,7 @@ A: Here's a start.
 
 REV1, REV2 have an FTDI connector which talks to the board's hardware serial and can power the board with the right jumpers in place.  The AVR has to be bootloaded before insertion into the socket.
 
-REV7, REV8, REV11 use our IC2EXT connector V1, and you will probably want a dongle like this to talk serial and do In Circuit Programming (ie the AVR nned not be removed to have a bootloader installed):
+REV7, REV8, REV11 use our IC2EXT connector V1, and you will probably want a dongle like this to talk serial and do In Circuit Programming (ie the AVR need not be removed to have a bootloader installed):
 
 https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/201610-programming-dongle
 
