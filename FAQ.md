@@ -53,6 +53,9 @@ https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p
 
 REV10 uses our IC2EXT connector V2, which can accept FTDI an ICP connectors directly, without a dongle.
 
+More on IC2EXT:
+
+https://github.com/opentrv/OpenTRV-standards/tree/master/standards/I2CEXT/tech-specs
 
 
 ### Q: What's with all the different product names?
