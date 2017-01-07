@@ -1,6 +1,6 @@
 # Connecting a RaspberryPi
 
-The RaspberryPi has a UART on it, so it is quite simple to interface directly with a Stats Hub (or any other of the devices really).
+The Walrus is a great board if you're working with a bunch of OpenTRV devices, and burning bootloaders, as it can easily switch into ISP mode, and provide power to the target boards, but as the RasberryPi comes with a UART all ready to go, it seemed like it would be nice to just use that to talk directly to the Stats Hub...
 
 ## Setting up the Pi
 
@@ -121,3 +121,6 @@ Should produce some output, depending on what you have registered with the Hub:
 	{"@":"99A9AAB0D5968399","vac|h":0,"L":0,"T|C16":313}
 	
 	{"@":"C1F8BED8A9AAB8C5","+":7,"T|C16":310,"H|%":60,"O":1}
+
+
+If you have any questions or comments, head over to [the forum thread all about it](https://forum.myradbot.com/t/accessing-the-stats-hub-data-without-a-walrus-using-a-raspberrypi/46).
