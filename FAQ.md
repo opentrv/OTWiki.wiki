@@ -39,6 +39,8 @@ Both the REV8 and REV10s have RFM23B radio modules on board and so can communica
 
 REV8 schematic ("relay module" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
 
+REV8 hardware basic test code: https://github.com/opentrv/OTRadioLink/releases/tag/20170108-REV8-basic-hardware-test-code
+
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
 ### Q: What connectors are on each board and how do I connect to them for serial and burning a bootloader?
