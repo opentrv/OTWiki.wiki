@@ -39,7 +39,7 @@ Both the REV8 and REV10s have RFM23B radio modules on board and so can communica
 
 REV8 schematic ("relay module" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
 
-REV8 hardware basic test code: https://github.com/opentrv/OTRadioLink/releases/tag/20170108-REV8-basic-hardware-test-code
+REV8 hardware basic test code: https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/20170108-REV8-basic-hardware-test-code/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/testsuite/201611/REV8Minimal-201701/REV8Minimal-201701.ino (tag 20170108-REV8-basic-hardware-test-code)
 
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
