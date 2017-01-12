@@ -84,4 +84,4 @@ http://www.diydoctor.org.uk/projects/thermostatic-radiator-valves.htm
 
 ### Q: I can't program my REV11 with a bootloader! Wagwan?
 
-A: This is due to a board error on the original manufacturing run. The problem is easily fixed with the solutions in the REV11 board [errata](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/REV11/ERRATA.txt)
+A: This is due to a board error on the original manufacturing run. The problem is easily fixed with the solutions in the REV11 board [errata](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/REV11/ERRATA.txt).
