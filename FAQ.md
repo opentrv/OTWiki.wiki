@@ -21,6 +21,7 @@ A:
 * OpenTRV web site http://opentrv.org.uk
 * OpenTRV mailing lists http://lists.opentrv.org.uk
 * OpenTRV AVR-based hardware/schematics: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware
+* OpenTRV AVR-based hardware test code info: https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/HARDWARE_TESTS.txt
 * Damon's OpenTRV pages http://www.earth.org.uk/open-source-programmable-thermostatic-radiator-valve.html
 
 ### Q: What's the difference between Radbot and OpenTRV?
@@ -39,7 +40,7 @@ Both the REV8 and REV10s have RFM23B radio modules on board and so can communica
 
 REV8 schematic ("relay module" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
 
-REV8 hardware basic test code: https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/20170108-REV8-basic-hardware-test-code/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/testsuite/201611/REV8Minimal-201701/REV8Minimal-201701.ino (tag 20170108-REV8-basic-hardware-test-code)
+REV8 hardware basic test code: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/REV8HardwareTest
 
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
@@ -53,14 +54,13 @@ REV7, REV8, REV11 use our IC2EXT connector V1, and you will probably want a dong
 
 https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/201610-programming-dongle
 
-REV10 uses our IC2EXT connector V2, which can accept FTDI an ICP connectors directly, without a dongle.
+REV10 uses our IC2EXT connector V2, which can accept FTDI and ICP connectors directly, without a dongle.
 
 More on IC2EXT:
 
 https://github.com/opentrv/OpenTRV-standards/tree/master/standards/I2CEXT/tech-specs
 
 The Walrus board https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/walrus uses a CH340G chip to talk to the ATMega serially, and allows programmatic (via a GPIO line) switching between an ISP input (from a USBTiny programmer, for example) and the serial connection, and a variety of power options for the I2CEXT 14 and 20 pin connectors. Plus some breakout pins for monitoring what's going on - debugging, etc. This board was designed for our production testing and programming rigs.
-
 
 ### Q: What's with all the different product names?
 
@@ -71,6 +71,8 @@ REV7 schematic ("valve" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tr
 A stats hub is a REV11 device that can receive data from Radbots and pass it on to other systems, such as a PC or a Raspberry Pi. With different firmware, a REV11 can also be a battery powered node that reports temperature, relative humidity etc. to a stats hub.
 
 REV11 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV11
+
+REV11 basic hardware test code: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV11/REV11HardwareTest
 
 An internet gateway is the combination of a stats hub and a Raspberry Pi, plus software to communicate across the internet.
 
