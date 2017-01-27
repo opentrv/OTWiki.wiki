@@ -14,6 +14,9 @@ Eg C11 can be temporarily bridged with a link of thin wire, or replaced with a p
 
 For those that want a standard dongle to connect to boards with our I2CEXT V1 14-pin connector, which allows both SPI (for burning a bootloader) and serial/FTIC connections, this is the how-to for (eg) Veroboard.
 
+## How to Build a REV2 or REV11 Stats hub for FS20 or Secure Comms
+
+Common ways of putting listen-only stats hubs together for secure and non-secure comms.
 Dongle diagram: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/201610-programming-dongle
 
 (Damon has one or two available with pics if helpful...)
