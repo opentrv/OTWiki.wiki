@@ -10,7 +10,7 @@ We want to test against different cases, such as:
 ## Model Assumptions
 - All 6 surfaces of room are exposed to the same temperature.
 - All thermal capacitances in the room (except due to air) can be lumped together.
-- Only heat source is the radiator (no heating due to solar/electronic appliances etc).
+- Only heat source is the radiator (no heating due to solar gain, electronic appliances etc, secondary heating devices).
 - Only heat loss is to outside world.
 - Room temperature does not affect outside world temperature.
 - Adjoining rooms can be ignored (original model is a single room house floating in the air)
