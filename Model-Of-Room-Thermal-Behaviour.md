@@ -3,7 +3,7 @@ We want to test against different cases, such as:
 - Good insulation.
 - Weak boiler.
 - Multiple radiators.
-- Poorly positioned radiators (e.g. blocked by cabinet).
+- Poorly positioned radiators (e.g. covered by curtains, blocked by cabinet).
 - Different radiator temperatures.
 
 # Design
