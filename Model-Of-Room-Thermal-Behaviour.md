@@ -1,3 +1,11 @@
+Rather than just chuck devices into homes and hope that they work, rather better is to be able to show up front that:
+- There is a sound physical model behind their function, across the range of target installations.
+- The software and hardware actually does what is expected.
+
+The second is to some extent taken care of by suitable unit tests, CI, etc.  The former can also be folded into such tests.
+
+The first requires some modelling, partly theoretical, and partly driven and validated by actual field data.  There will be various levels of complexity and various parameters to cover different situations.
+
 We want to test against different cases, such as:
 - Poor insulation.
 - Good insulation.
