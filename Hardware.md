@@ -14,6 +14,8 @@ The Boiler Controller is used to control the central heating boiler, so that it 
 ![Boiler Controller](img/hardware/boiler_controller-annotated.png)
 ![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
 
+[REV8 Schematic](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127/Relay_Module_Rev_B.pdf)
+
 
 ## Walrus (REV19)
 The Walrus is a development board used to connect to the other boards in order to upload
