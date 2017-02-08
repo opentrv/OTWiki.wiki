@@ -2,8 +2,8 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 
 # PCB 
 
-![Boiler Controller](img/hardware/boiler_controller-annotated.png = 250x)
-![Boiler Controller](img/hardware/boiler_controller-annotated-back.png = 250x)
+![Boiler Controller](img/hardware/boiler_controller-annotated.png)
+![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
 
 # Schematic
 
