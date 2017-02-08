@@ -13,8 +13,12 @@ The TRV1 board is the one found inside the actual TRV.
 ## Boiler Controller (REV8)
 The Boiler Controller is used to control the central heating boiler, so that it can be turned on and off as the individual TRV devices request heat.
 
+Go to the [[REV8]] page
+
 ![Boiler Controller](img/hardware/boiler_controller-annotated.png)
 ![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
+
+Go to the [[REV8]] page
 
 Schematic is [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127/Relay_Module_Rev_B.pdf)
 
