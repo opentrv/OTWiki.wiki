@@ -8,9 +8,13 @@ A: Radbot is a simple, cost-effective, retrofit replacement for traditional Ther
 
 ![What is OpenTRV](https://docs.google.com/drawings/d/1oPBxoKelujnWJAQssksoY4h5aN6qztwtpNOHovBlLs4/pub?w=666&h=587)
 
+### Q: How do I Use a Radbot (aka TRV1.X)?
+
+A: See  [here](https://github.com/opentrv/OTWiki/wiki/Sample-User-Guide-to-TRV1.X-eg-for-Trial)
+
 ### Q: How much can I really save?
 
-Actual energy savings will vary from user to user but it is estimated that with just the Radbot TRV installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the Radbot + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
+A: Actual energy savings will vary from user to user but it is estimated that with just the Radbot TRV installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the Radbot + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
 
 ### Q: Where is ...?
 
