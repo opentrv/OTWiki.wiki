@@ -34,7 +34,7 @@ A: OpenTRV is the name of the open source hardware and software project. Radbot 
 
 ### Q: What are the different types of boiler controllers?
 
-A: There are two different ones: REV8 and REV10.
+A: There are two different ones: [[REV8]] and REV10.
 
 A [[REV8]] requires an external power supply, 5V to 12V, and has three buttons and three LED lights on the board.
 
