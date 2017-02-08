@@ -1,5 +1,4 @@
 * [Search](https://github.com/opentrv/OTWiki/search?q=Search&type=Wikis)
-
 * [[Home]]
 * [[What is OpenTRV|FAQ#q-what-is-radbot]]
 * [[Recommended Tools]]
