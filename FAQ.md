@@ -10,7 +10,7 @@ A: Radbot is a simple, cost-effective, retrofit replacement for traditional Ther
 
 ### Q: How do I Use a Radbot (aka TRV1.X)?
 
-A: See  [here](https://github.com/opentrv/OTWiki/wiki/Sample-User-Guide-to-TRV1.X-eg-for-Trial)
+A: See  [here](Sample-User-Guide-to-TRV1.X-eg-for-Trial)
 
 ### Q: How much can I really save?
 
