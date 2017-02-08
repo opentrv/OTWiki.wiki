@@ -5,3 +5,4 @@
 * [[Things that need doing]]
 * [[Puzzling Long Term Bugs]]
 * [[Hardware - getting started|Getting started]]
+* [[FAQ]]
