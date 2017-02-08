@@ -15,8 +15,8 @@ The Boiler Controller is used to control the central heating boiler, so that it 
 
 Go to the [[REV8]] page
 
-![Boiler Controller](img/hardware/boiler_controller-annotated.png)
-![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
+![Boiler Controller](img/hardware/boiler_controller-annotated.png = 250x)
+![Boiler Controller](img/hardware/boiler_controller-annotated-back.png = 250x)
 
 Go to the [[REV8]] page
 
