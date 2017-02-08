@@ -7,4 +7,6 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 
 # Schematic
 
+![Schematic](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127/Relay_Module_Rev_B.pdf)
+
 Schematic is [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127/Relay_Module_Rev_B.pdf)
