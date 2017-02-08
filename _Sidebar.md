@@ -1,0 +1,1 @@
+(Search)[https://github.com/opentrv/OTWiki/search?utf8=%E2%9C%93&q=Search&type=Wikis]
