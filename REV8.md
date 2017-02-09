@@ -5,6 +5,22 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 ![Boiler Controller](img/hardware/boiler_controller-annotated.png)
 ![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
 
+## Pinouts
+1. SPI_MSIO
+2. VCC - 3.3v
+3. SPI_SCLK
+4. SPI_MOSI
+5. RESET
+6. GND
+7. BOILER
+8. 
+9. SCL
+10. SDA
+11. RXD0B
+12. TXD0B
+13.
+14. DQB
+
 # Schematic
 
 [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127/Relay_Module_Rev_B.pdf)
