@@ -6,6 +6,8 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 ![Boiler Controller](img/hardware/boiler_controller-annotated-back.png)
 
 ## Pinouts
+
+### J1
 1. SPI_MSIO
 2. VCC - 3.3v
 3. SPI_SCLK
@@ -20,6 +22,10 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 12. TXD0B
 13.
 14. DQB
+
+### J5
+1. ???
+2. ???
 
 # Schematic
 
