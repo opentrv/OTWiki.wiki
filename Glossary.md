@@ -1,3 +1,7 @@
+* DORM1
+  * See REV7
+* REV7
+  * REV7 is the all-in-one TRV also known as DORM1 as it was originally conceived for university dormitories
 * [[REV8]]
   * [[Boiler Controller]] board that requires an external power supply
 * REV10
