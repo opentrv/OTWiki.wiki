@@ -9,6 +9,7 @@ Key Features
   * sync word 
   * header check 
   * CRC
-* Built-in modulation/demodulation
+* Built-in modulation/demodulation (FSK/GFSK/OOK/bit banging)
+
 
 
