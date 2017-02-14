@@ -6,9 +6,9 @@ Key Features
 * Up to 256 kbps
 * Programmable channel frequency
 * Onboard packet handler (optional)
-** sync word 
-** header check 
-** CRC
+  * sync word 
+  * header check 
+  * CRC
 * Built-in modulation/demodulation
 
 
