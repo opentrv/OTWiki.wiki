@@ -1,5 +1,5 @@
 ## Physical Components
-There are 3 main components to OpenTRV - they communicate over wireless
+There are 3 main components to OpenTRV - they communicate over wireless RF
 * Smart radiator valve actuators - fitted to radiator valve heads, running on batteries
 * Boiler controller - listens for valves requesting heat
 * Secure stats hub - listens to valves, gathers stats
