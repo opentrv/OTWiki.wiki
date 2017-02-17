@@ -18,3 +18,4 @@ Where to find the various software and hardware components of OpenTRV.
 ## Docs and Standards
 - [Docs](https://github.com/opentrv/OpenTRV-docs)
 - [Standards](https://github.com/opentrv/OpenTRV-standards)
+- [[Technical Overview]]
