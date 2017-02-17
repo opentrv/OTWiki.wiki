@@ -4,7 +4,7 @@ There are 3 main components to OpenTRV - they communicate over wireless RF
 * Boiler controller - listens for valves requesting heat
 * Secure stats hub - listens to valves, gathers stats
 
-The boards are powered by Amtel AVR microcontrollers (similar to Arduino) and use [[RFM23B]] radio transcievers for communication.
+The boards are powered by [[Amtel AVR ATMEGA]] microcontrollers (similar to Arduino) and use [[RFM23B]] radio transcievers for communication.
 
 The boards have sensors for temperature, humidity, light level
 
