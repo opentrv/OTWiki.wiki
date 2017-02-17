@@ -18,8 +18,8 @@ The REV8 board is a type of [[Boiler Controller]].  It varies from the [[REV10]]
 8. 
 9. SCL
 10. SDA
-11. RXD0B
-12. TXD0B
+11. "RXD0B" - Board Tx (0-3v)
+12. "TXD0B" - Board Rx
 13.
 14. DQB
 
