@@ -9,4 +9,4 @@ The boards are powered by Amtel AVR microcontrollers (similar to Arduino) and us
 The boards have sensors for temperature, humidity, light level
 
 ## Code
-A single [generic code base](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/V0p2_Main) is used across the AVR based boards - [C style macros](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/V0p2_Main/V0p2_Generic_Config.h) are used to tailor the binary to the functions required on the board and to conserve ROM space.
+A single C++ [generic code base](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/V0p2_Main) is used across the AVR based boards - [C style macros](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/V0p2_Main/V0p2_Generic_Config.h) are used to tailor the binary to the functions required on the board and to conserve ROM space.
