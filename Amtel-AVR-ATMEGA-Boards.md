@@ -1,4 +1,4 @@
-OpenTRV currently uses Amtel AVR ATMEGA328P micro-controller - this generation of boards are known as V0p2 (v0.2).
+OpenTRV currently uses Amtel AVR [ATMEGA328P](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf) micro-controller - this generation of boards are known as V0p2 (v0.2).
 
 Features
 
