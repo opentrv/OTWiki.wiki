@@ -11,4 +11,4 @@
 * [[RFM23B]]
   * Radio transceiver module used on various boards
 * V0p2
-  * Describes the generation of boards powered by an [[Amtel AVR ATMEGA|Amtel AVR ATMEGA]] microcontroller
+  * Describes the generation of boards powered by an [[Amtel AVR ATMEGA|Amtel AVR ATMEGA Boards]] microcontroller
