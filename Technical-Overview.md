@@ -10,6 +10,7 @@ The different boards are powered by [[Amtel AVR ATMEGA|Amtel AVR ATMEGA Boards]]
 
 In terms of I/O, the boards use buttons, LEDs, temperature sensors, humidity sensors, light level sensors, relays, motors, serial communications and [[RFM23B]] radio transcievers to perform their tasks.
 
+A [[Raspberry Pi]] can connect to the secure stats hub to provide more processor intensive tasks.
 
 ## Code
 A single C++ [generic code base](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/V0p2_Main) is used across the AVR based boards - [C style macros](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/V0p2_Main/V0p2_Generic_Config.h) are used to tailor the binary to the functions required on the board and to conserve ROM space.
