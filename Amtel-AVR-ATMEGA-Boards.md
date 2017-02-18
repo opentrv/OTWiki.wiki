@@ -18,6 +18,6 @@ Common ways to program the ATMEGA are:
   * OpenTRV Walrus board
   * Arduino Uno
 
-More information here about [[ATMEGA firmware upgdate]].
+More information here about [[ATMEGA firmware programming]].
 
 
