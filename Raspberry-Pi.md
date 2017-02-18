@@ -9,5 +9,7 @@ All Raspberry Pi boards feature
 * HDMI
 * Linux
 * USB
+* 3.3v RS232 Serial
+  * Serial port instructions [[here|RaspberryPi Serial]]
 
 The [£4 Pi Zero](https://thepihut.com/products/raspberry-pi-zero?variant=14062715972) has 512MB RAM.  You will probably want a [£2 micro USB adapter](https://thepihut.com/products/usb-to-microusb-otg-converter-shim) and a [£3 WiFi adapter](http://www.ebay.co.uk/itm/111756157681).
