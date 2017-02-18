@@ -11,3 +11,5 @@
 
 ## Development road map
 ![system diagram](https://docs.google.com/drawings/d/15Hlo5ciptxnYyBMKqH2W-ZQKsyZBWqFJw3UMv7kmrfA/pub?w=911&h=505)
+
+[[More info|Technical overview]]
