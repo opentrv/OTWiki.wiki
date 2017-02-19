@@ -6,13 +6,23 @@ The Walrus is a great board if you're working with a bunch of OpenTRV devices, a
 
 The first challenge is that the RaspberryPi comes set up in such a way that the UART is already being used to output the console output, so trying to use it for anything else will just not work.
 
-The first step therefore is to turn off the default console output on this serial port. These instructions apply to the RaspberryPi 3, I haven't tried it with any other revisions, so the instructions will vary! Search around for "disabling serial console".
+The first step therefore is to turn off the default console output on this serial port. Instructions will vary depending on which model of Raspberry Pi you are using.  Search around for "disabling serial console".
+
+### Raspberry Pi 3
 
 1. Edit `/boot/config.txt` and make sure that `enable_uart` is set to `1`. If it is zero, it is disabled.
 1. Edit `/boot/cmdline.txt` and remove any `console` options that reference `serial`. For example, my config for Raspbian Jessie had this in it, which I removed: `console=serial0,115200`
 1. Reboot.
 
 The serial port should now be available for use just like any other serial port, under `/dev/serial0`.
+
+### Raspberry Pi Zero
+
+1. Edit `/boot/cmdline.txt` and remove any `console` options that reference `serial`. For example, my config for Raspbian Jessie had this in it, which I removed: `console=serial0,115200`
+1. Reboot.
+
+The serial port should now be available for use just like any other serial port, under `/dev/serial0`.
+
 
 ## Wiring up to the Secure Stats Hub
 ![Secure Stats Hub](img/hardware/stats_hub_serial.png)
