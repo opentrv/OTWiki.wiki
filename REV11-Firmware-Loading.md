@@ -74,10 +74,10 @@ Uploading firmware via the Arduino IDE should not clear the device configuration
 
 ### The Sensors
 - Open the serial monitor and wait for the first few transmission attempts.
-- If `!Tx err` appears, a key has not been set. See [Key Setting](#key-setting) at the end of this manual.
+- If `!Tx err` appears, a key has not been set. See [Key Setting](#key-setting).
 
 ### The Statshub
-- If Rx err warnings appear, then either no key is set, or it is receiving from unpaired devices with the correct key. See the key setting and node association sections.
+- If Rx err warnings appear, then either no key is set, or it is receiving from unpaired devices with the correct key. See [Key Setting](#key-setting) and [Setting Node Associations](#setting-node-associations).
 
 
 # Pairing Sensors to a Stats-hub
