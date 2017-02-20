@@ -76,7 +76,7 @@ test_serial.py:
     
     while 1:
         x = ser.readline()
-    print x
+        print x
     
 Then run it:
 
