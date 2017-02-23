@@ -82,6 +82,8 @@ Then run it:
 
     sudo python ./test_serial.py
 
+See [[Troubleshooting]] if you have problems.
+
 ### Go
 
 test_serial.go:
