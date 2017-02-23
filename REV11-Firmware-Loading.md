@@ -81,6 +81,9 @@ Uploading firmware via the Arduino IDE should not clear the device configuration
 
 
 # Pairing Sensors to a Stats-hub
+
+Note: A general guide to pairing can be found at [[Pairing Devices]].
+
 ## Key Setting
 - Enter a 16 byte key using the command `K B ` followed by a string of 16 space delimited hexadecimal values, e.g. `K B 00 11 22 33 44 55 66 77 88 99 aa bb cc dd ee ff`
 - On success, it will print the key followed by `B set\nOK`
