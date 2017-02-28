@@ -79,3 +79,7 @@ where:
 - Don't have nice data to validate model against.
 - No idea how the reported valve open % correlates to heat flow from the radiator
 - No idea how the reported valve open % correlates to the actual amount the valve is open!  (Though it is probably monotonic within a single stroke, ie if the direction does not change.)
+
+## Misc potentially useful links
+- www.esru.strath.ac.uk/Programs/ESP-r.htm
+- https://learn.openenergymonitor.org/sustainable-energy/building-energy-model/dynamicmodel
