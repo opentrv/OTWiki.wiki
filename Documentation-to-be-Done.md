@@ -21,3 +21,7 @@ Dongle diagram: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Ardu
 
 (Damon has one or two available with pics if helpful...)
 
+## Documentation of the UI and CLI.
+
+i.e. what does !r2 mean? What do the various LED behaviours mean? What do the various strings output to the CLI mean?
+Currently they can be found if you know exactly what source file you need to look in for that particular case, but it would make life easier if there was a central place where they can be found.
