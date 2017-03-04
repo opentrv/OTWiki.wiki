@@ -1,3 +1,10 @@
+## Serial console
+
+* `!r2` printed on the serial console within a couple of seconds of a v0p2 board booting, followed by rapid red flashing LED
+  * Context: REV8 board running REV10 code (CONFIG_REV10_SECURE_BHR)
+    * Reason: CONFIG_REV10_SECURE_BHR is expecting a GSM module, but can't find it, so panics.
+    * Resolution: Use a more appropriate build config for the board
+
 ## Python
 
 * Error `ImportError: No module named serial`
