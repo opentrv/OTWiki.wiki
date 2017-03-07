@@ -25,6 +25,7 @@ A:
 * OpenTRV web site http://opentrv.org.uk
 * OpenTRV mailing lists http://lists.opentrv.org.uk
 * OpenTRV [announcements](http://lists.opentrv.org.uk/pipermail/opentrv-announce/), [interest](http://lists.opentrv.org.uk/pipermail/opentrv-interest/) and [dev](http://lists.opentrv.org.uk/pipermail/opentrv-dev/) mailing lists
+* OpenTRV [continuous integration](https://travis-ci.org/opentrv) service
 * OpenTRV AVR-based hardware/schematics: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware
 * OpenTRV AVR-based hardware test code info: https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/HARDWARE_TESTS.txt
 * Damon's OpenTRV pages http://www.earth.org.uk/open-source-programmable-thermostatic-radiator-valve.html
