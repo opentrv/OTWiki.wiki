@@ -33,6 +33,10 @@ See [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/h
 
 # Software
 
-## Basic test software
+## Production-ready code
+* Branch: [master](https://github.com/opentrv/OpenTRV-Arduino-V0p2)
+* Config: CONFIG_REV8_SECURE_BHR
 
-See [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/REV8HardwareTest)
+## Basic board test software
+
+* See [here](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/REV8HardwareTest)
