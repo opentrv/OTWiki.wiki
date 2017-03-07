@@ -1,5 +1,11 @@
 ## Arduino IDE
 
+* Error: `An error occurred while uploading the sketch`
+  * Scenario: Uploading an Arduino sketch via the [[bootloader|ATMEGA-firmware-programming]]
+    * Reason: This may be due to a [known compatibility issue](https://forum.myradbot.com/t/an-error-occurred-while-uploading-the-sketch-using-serial-cable/68/2?u=andy_joiner) with the Arduino IDE when verifying the upload.
+    * Verify: Enable verbose output during upload:
+      * In the Arduino IDE: File > Preferences > Show verbose output during > upload
+
 ## Python
 
 * Error `ImportError: No module named serial`
@@ -11,7 +17,7 @@
     * Investigate: Run your app script directly from python for more for more information (could be a missing library), e.g. 
       * Python2: `python app.py`
       * Python3: `python3 app.py`
-
+ 
 ## Serial console
 
 * `!r2` printed on the serial console within a couple of seconds of a v0p2 board booting, followed by rapid red flashing LED
