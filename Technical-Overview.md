@@ -15,4 +15,12 @@ In terms of I/O, the boards use buttons, LEDs, temperature sensors, humidity sen
 A [[Raspberry Pi]] can connect to the secure stats hub to provide more processor intensive tasks.
 
 ## Code
-A single C++ [generic code base](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/V0p2_Main) is used across the AVR based boards - [C style macros](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/V0p2_Main/V0p2_Generic_Config.h) are used to tailor the binary to the functions required on the board and to conserve ROM space.
+A single C++ [generic code base](https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/V0p2_Main) is used across the AVR based boards - [C style macros in file V0p2_Generic_Config.h](https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/Arduino/V0p2_Main/V0p2_Generic_Config.h) are used to tailor the binary to the functions required on the board and to conserve ROM space.  Simply un-comment only the #define CONFIG_XXX that you require and compile the 
+
+### Libraries
+To build the [OpenTRV-Arduino-V0p2](https://github.com/opentrv/OpenTRV-Arduino-V0p2) project in the Arduino IDE, two libraries are required, and they must be of a compatible version.
+
+*  [OTRadioLink](https://github.com/opentrv/OTRadioLink/blob/master/OTRadioLink.zip)
+*  [OTAESGCM](https://github.com/opentrv/OTAESGCM/blob/master/OTAESGCM.zip)
+
+To ensure you are using compatible versions of the libraries, ensure you check out matching branches or tags in each repo.
