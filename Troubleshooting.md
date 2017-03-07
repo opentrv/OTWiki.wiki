@@ -5,7 +5,10 @@
     * Reason: This may be due to a [known compatibility issue](https://forum.myradbot.com/t/an-error-occurred-while-uploading-the-sketch-using-serial-cable/68/2?u=andy_joiner) with the Arduino IDE when verifying the upload.
     * Verify: Enable verbose output during upload:
       * In the Arduino IDE: File > Preferences > Show verbose output during > upload
-
+      * Try the upload again
+      * Confirm that the issue happens during the verify, e.g.
+        * `Reading | ##############################An error occurred while uploading the sketch`
+     
 ## Python
 
 * Error `ImportError: No module named serial`
