@@ -24,3 +24,6 @@ To build the [OpenTRV-Arduino-V0p2](https://github.com/opentrv/OpenTRV-Arduino-V
 *  [OTAESGCM](https://github.com/opentrv/OTAESGCM/blob/master/OTAESGCM.zip)
 
 To ensure you are using compatible versions of the libraries, ensure you check out matching branches or tags in each repo.
+
+## CI Build
+See https://travis-ci.org/opentrv
