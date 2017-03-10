@@ -14,6 +14,16 @@ We want to test against different cases, such as:
 - Poorly positioned radiators (e.g. covered by curtains, blocked by cabinet).
 - Different radiator temperatures.
 
+![](https://raw.githubusercontent.com/opentrv/OpenTRV-docs/master/docs/thermal_model/20170310-thermal-model.png)
+Plot of the thermal model with a TRV running an all in one unit under the current control algorithm.
+
+![](https://raw.githubusercontent.com/opentrv/OpenTRV-docs/master/docs/thermal_model/20170310-thermal-model-binary.png)
+Plot of the thermal model with a TRV running an all in one unit running a binary control algorithm.
+
+- In the current control algorithm, the valve only shuts to about 40%, which corresponds to the level at which the radiator is no longer heating the room in the model.
+- The much simpler binary control algorithm performs fairly well in the model.
+- The temperature at the valve (in yellow) swings wildly, but the room temperature (in blue) only swings by a couple of degrees.
+
 # Design
 ## Model Assumptions
 - All 6 surfaces of room are exposed to the same temperature.
@@ -29,6 +39,10 @@ We want to test against different cases, such as:
 
 ## Basic Model
 <Schematic here>
+- The room is modelled as three thermal resistances and capacitances in series.
+- The radiator and outside world are modelled as voltage sources.
+- The TRV is modelled as a separate resistance and capacitance. As it is so small, it is ignored by the rest of the room model.
+- The time delay between the TRV opening the valve and the radiator heating up is modelled using a fixed time delay.
 
 ## Equations
 ### Conservation of energy
@@ -67,18 +81,21 @@ where:
 - delta\_T is the temperature change in K.
 
 ### Table of heat flows and stores.
-| Heat flow | Equation |
-| :--- | ---|
-| Radiator | dQ\_rad = U\_rad * (T\_rad - T\_room) |
-| Heat Loss | dQ\_walls = U\_walls * (T\_outside - T\_room) |
-| Thermal capacitance of objects in room | Q\_misc = T\_obj |
-| Thermal capacitance of air in room | Q\_air = T\_room |
+| Heat flow | Equation | Notes |
+| :--- | ---| --- |
+| Radiator | dQ\_rad = U\_rad * (T\_rad - T\_room) | T_rad is capped at a reasonable value (e.g. 70C) and cannot be less than T\_room |
+| Heat Loss | dQ\_walls = U\_walls * (T\_outside - T\_room) |  |
+| Thermal capacitance of objects in room | Q\_misc = T\_obj |  |
+| Thermal capacitance of air in room | Q\_air = T\_room |  |
+
 
 ## Problems/stuff left to solve
-- Radiator heat up lags behind opening valve.
+- ~~Radiator heat up lags behind opening valve.~~
+- ~~All in one TRV affected by radiator more than room is.~~
 - Don't have nice data to validate model against.
 - No idea how the reported valve open % correlates to heat flow from the radiator
 - No idea how the reported valve open % correlates to the actual amount the valve is open!  (Though it is probably monotonic within a single stroke, ie if the direction does not change.)
+- Room does not heat up reasonably if model starts at below 16 C.
 
 ## Misc potentially useful links
 - www.esru.strath.ac.uk/Programs/ESP-r.htm
