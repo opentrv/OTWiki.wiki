@@ -15,7 +15,7 @@ We want to test against different cases, such as:
 - Different radiator temperatures.
 
 ![](https://raw.githubusercontent.com/opentrv/OpenTRV-docs/master/docs/thermal_model/20170310-thermal-model.png)
-Plot of the thermal model with a TRV running an all in one unit under the current control algorithm.
+Plot of the thermal model with a TRV running an all in one unit under the current (2017/03) control algorithm.
 
 ![](https://raw.githubusercontent.com/opentrv/OpenTRV-docs/master/docs/thermal_model/20170310-thermal-model-binary.png)
 Plot of the thermal model with a TRV running an all in one unit running a binary control algorithm.
