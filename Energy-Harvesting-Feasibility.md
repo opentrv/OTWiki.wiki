@@ -11,12 +11,103 @@ Energy harvesting parameters based on measurements of TRV1.X
 ### Previous estimates/calcs
 http://www.earth.org.uk/OpenTRV-archive.html#energyharvesting
 
-## Energy consumption
-- Motor consumption for complete extension and retraction: 7.1J@2.5V
-    - Based on integrating an example motor consumption curve, measured with TRV on a radiator valve.
-- Radio consumption: ignored.
-- Active uC consumption: ignored.
-- Sleep mode consumption: ignored.
+## Power Consumption
+## Sources of Power Consumption
+- Motor.
+- Radio.
+- Sensors:
+    - Pot.
+    - Temp sensor.
+    - Light sensor.
+- LED: Ignored
+- MCU: Ignored
+    - Active.
+    - Sleep.
+- Leakage currents: Ignored
+
+## Average Power Consumption Over a Day
+- 2.5 V.
+- Daily consumption.
+- All values calculated from max values in datasheet, except where noted.
+
+### Motor
+- 1000% valve movement per day.
+```
+P_motor = (10 * 7.1 J) / ((60 s)^2 * 24)
+P_motor = 830 uW
+```
+
+### Radio
+- RFM23B
+- 1 Tx per 240 s
+- Estimate of 15 ms per Tx
+```
+I_20dBm = 85000 uA
+I_13dBm = 30000 uA
+I_1dBm = 18000 uA
+P_active = (2.5 V)^2 * 30000 = 190000 uW (No maximum Tx current provided)
+P_sleep = (2.5 V)^2 * 0.8 uA = 5.0 uW
+duty_cycle = (15 ms) / (240 * 1000 ms) = 6.3e-5
+P_radio = (P_active * duty_cycle) + (P_sleep * (1 - duty_cycle))
+P_radio = (190000 * 6.3e-5) + (5.0 * (1 - 6.3e-5))
+P_radio = 17 uW
+```
+
+### Sensors
+#### Potentiometer
+- 47 K(+-20%) pot (could use higher values).
+- On IO\_POWER\_UP (Estimate active for 10 ms every 2 s).
+- Ignore MCU ADC conversion current.
+```
+P_active = (2.5 V)^2 / (47000 * 0.8) R = 170 uW
+duty_cycle = (10 ms) / (2 * 1000 ms) = 0.005
+P_pot = P_active * duty_cycle
+P_pot = 170 * 0.005
+P_pot = 0.85 uW
+```
+
+#### Light Sensor
+- TEPT4400 w/ 100 K(+-20%)
+- Assume saturated ie. PHT is short circuit.
+- On IO\_POWER\_UP (Estimate active for 10 ms every 2 s).
+- Ignore MCU ADC conversion current.
+```
+P_active = (2.5 V)^2 / (100000 * 0.8) R = 78 uW
+duty_cycle = (10 ms) / (2 * 1000 ms) = 0.005
+P_light = P_active * duty_cycle
+P_light = 78 * 0.005
+P_light = 0.39 uW
+```
+
+#### Temp Sensor
+- SHT21.
+- Sample every 60 seconds.
+```
+P_active = 1000 uW
+P_sleep = 1.2 uW
+duty_cycle = (22 ms) / (60 * 1000 ms) = 3.66e-4 (12 bit conversion. 14 bit takes 85 ms)
+P_temp = (P_active * duty_cycle) + (P_sleep * (1 - duty_cycle))
+P_temp = (1000 * 3.66e-4) + (1.2 * (1 - 3.66e-4))
+P_temp = 1.6 uW
+```
+
+### LED
+- Vf = 2 V
+```
+P_active = (2.5-2.0 V) / 470 R
+P_active = 1000 uW
+duty_cycle = ???
+P_led = ???
+```
+
+### MCU
+
+### Total Consumption Excl. LED, MCU & Leakage Currents.
+```
+P_tot = P_motor + P_radio + P_pot + P_light + P_temp
+P_tot = 830 + 17 + 0.85 + 0.39 + 1.6
+P_tot = 850 uW
+```
 
 # Super-capacitor feasibility
 Estimates based on http://uk.farnell.com/bussmann-by-eaton/hv1030-2r7106-r/cap-super-10f-2-7v-rad/dp/2148486
@@ -189,4 +280,3 @@ http://www.linear.com/solutions/1786
 RF, heat, water flow
 
 Flow: http://www.iop.org/resources/energy/index.html#.WCsXwwuekeo.email
-
