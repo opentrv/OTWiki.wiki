@@ -1,4 +1,4 @@
-Energy harvesting parameters based on measurements off TRV1.0
+Energy harvesting parameters based on measurements of TRV1.X
 
 # Constants and Estimates
 ## Design parameters
