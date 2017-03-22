@@ -10,6 +10,7 @@ Using:
 Setup was fairly painless. Just go to relevant websites, install dependencies and compile and install various components.
 - http://gqrx.dk/download
 - http://osmocom.org/projects/sdr/wiki/rtl-sdr
+
 Only pitfall:
 Newer Linux kernels come with a DVB driver module for the rtl2823. This needed to be blacklisted in order for the sdr driver to load.
 Following steps were tested on Ubuntu 16.10 and require super user:
@@ -51,7 +52,7 @@ blacklist rtl2832
     - https://oshearesearch.com/index.php/2015/05/31/building-a-burst-fsk-modem-in-gnu-radio-with-message-lambda-blocks-and-eventstream/
     - 
 
-### Decoding OOK
+### Decoding OOK (e.g. FS20 protocol)
 #### Basic Process
 On-Off-Keying switches the transmitter on and off to indicate a symbol. Therefore, we want to find the magnitude of the  envelope of the signal and extract bits from that.
 The basic process is:
@@ -81,3 +82,37 @@ The basic process is:
     - ```Endianness``` depends on the radio protocol. For the FS20 protocol on the RFM23B, I used MSB (Most Significant Bit sent first).
 1. Output to a file using ```File Sink```
 1. The file should be readable with cat or xxd.
+
+### Decoding 2GFSK (e.g. OpenTRV Fast Frames)
+#### Basic Process
+2 Frequency Shift Keying (2FSK) shifts between two frequencies to indicate the symbol.
+2GFSK is an extension of this that filters the frequency transitions in 2FSK to minimise the signal bandwidth.
+In order to extract the signal we need to:
+- Filter around the frequency of our signal to reject out of band noise.
+- Find the phase deviation with a quadrature demodulator (see [this](http://www.eetimes.com/document.asp?doc_id=1275839))
+- Decode the bits from the result... 
+
+#### In GRC
+Have not worked out how to extract bits, but can see the packet on the ```WX GUI Scope Sink``` utility.
+```
+Source => Low Pass Filter |=> Complex to Mag^2 => Multiply Const (x100) =>| WX GUI Scope Sink
+                          |=>           Quadrature Demodulator          =>|
+```
+- The LPF rejects anything outside our frequency band of interest. As my SDR was already centred on the signal, I filtered at 60 kHz as that was where the majority of the signal power was in the waterfall plot.
+- The top path provides a trigger signal (based on the received signal power) for the scope which is used to sync the scope to the packets. The ```Multiply Const``` block is used to give a large value, as the Scope cannot individually scale the input channels.
+- The bottom path demodulates the signal.
+
+To calculate the Quadrature Demodulator gain:
+```
+Gain = samp_rate/(2*math.pi*fsk_deviation_hz/8.0) (This equation is given by default in the block)
+Gain = 106.288
+- samp_rate = 2.4e6 (sample rate of my SDR)
+- fsk_deviation_hz = 28750 (frequency deviation setting for our fast frames)
+``` 
+
+The packets are visible by inspection assuming the scope is set up properly.
+<example pic>
+
+Unfortunately I have not yet worked out how to actually decode the packets and get something useful out of them.
+- The general consensus seems to be to use clock recovery to extract the symbols in the signal, but I have not got it to work.
+- ```Polyphase Clock Recovery``` along with the ```Bit Slicer``` is suggested [here](http://stackoverflow.com/questions/36251856/gfsk-demodulation-with-xlating-filter-in-gnu-radio), but I have yet to find anything I can understand on how to actually use it.
