@@ -8,6 +8,8 @@ Using:
 
 # Setup
 Setup was fairly painless. Just go to relevant websites, install dependencies and compile and install various components.
+- http://gqrx.dk/download
+- http://rtlsdr.org/
 Only pitfall:
 Newer Linux kernels come with a DVB driver module for the rtl2823. This needed to be blacklisted in order for the sdr driver to load.
 Following steps were tested on Ubuntu 16.10 and require super user:
