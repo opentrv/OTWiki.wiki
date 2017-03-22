@@ -78,6 +78,6 @@ The basic process is:
     - Use ```Tagged Stream Align``` to align the stream. This allows us to correctly align our bits into bytes.
 1. Pack the bit stream into bytes with ```Unpacked to Packed```
     - ```Bits per Chunk``` should be 1.
-    - ```Endianness``` depends on the radio protocol. For the FS20 protocol on the RFM23B, I used MSB.
+    - ```Endianness``` depends on the radio protocol. For the FS20 protocol on the RFM23B, I used MSB (Most Significant Bit sent first).
 1. Output to a file using ```File Sink```
 1. The file should be readable with cat or xxd.
