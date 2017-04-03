@@ -1,4 +1,4 @@
-- These are the tools and settings used to successfully send frames from the ZetaRF module to the RFM23B, using the OT GFSK57600 channel
+- These are the tools and settings used to successfully send frames from the ZetaRF module to the RFM23B, using the OT GFSK57600 channel.
 - Currently only works one way.
 
 __Note:__
@@ -59,7 +59,7 @@ __RF Parameters__
 
 __Packet__
 
-| Setting | Value | Unit |
+| Setting | Value | Unit |https://www.ofcom.org.uk/__data/assets/pdf_file/0028/84970/ir_2030-june2014.pdf
 | :--- | ---: | :--- |
 | Use Manchester encoding | unchecked |  |
 | __Packet TX threshold__ | 48 | bytes |
@@ -86,3 +86,7 @@ __GPIO and FRR__ Ignored.
 
 | Setting | Value | Unit |
 | :--- | ---: | :--- |
+
+# ISM bands
+- We transmit at 868.5 MHz which is in band 48. See page 21:
+https://www.ofcom.org.uk/__data/assets/pdf_file/0028/84970/ir_2030-june2014.pdf
