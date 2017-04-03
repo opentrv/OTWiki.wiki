@@ -280,3 +280,7 @@ http://www.linear.com/solutions/1786
 RF, heat, water flow
 
 Flow: http://www.iop.org/resources/energy/index.html#.WCsXwwuekeo.email
+
+## See also
+
+Combined PV and storage: http://www.nature.com/articles/srep45585
