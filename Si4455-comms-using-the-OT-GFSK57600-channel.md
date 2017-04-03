@@ -59,7 +59,7 @@ __RF Parameters__
 
 __Packet__
 
-| Setting | Value | Unit |https://www.ofcom.org.uk/__data/assets/pdf_file/0028/84970/ir_2030-june2014.pdf
+| Setting | Value | Unit |
 | :--- | ---: | :--- |
 | Use Manchester encoding | unchecked |  |
 | __Packet TX threshold__ | 48 | bytes |
@@ -88,5 +88,5 @@ __GPIO and FRR__ Ignored.
 | :--- | ---: | :--- |
 
 # ISM bands
-- We transmit at 868.5 MHz which is in band 48. See page 21:
+- We transmit at 868.5 MHz which is in EU band 48. See page 21:
 https://www.ofcom.org.uk/__data/assets/pdf_file/0028/84970/ir_2030-june2014.pdf
