@@ -1,0 +1,3 @@
+- Most of the interface is accessible via keyboard shortcuts. Hitting ```?``` brings up a list of them.
+- Build components and modules from a table [here](http://kicad.rohrbacher.net/quicklib.php)
+    - Haven't tested but [this](http://blog.atx.name/kicad-import-pdf-pinouts/) looks promising as well.
