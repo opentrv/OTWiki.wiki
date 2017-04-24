@@ -19,13 +19,24 @@
 
 # Experiments
 | Serial No | Hub ID | role | Start Time | Death Time |
-| --- | --- | :--- | --- | --- |
+| --- | --- | --- | --- | --- |
 | 10080 | C5 97 D0 A9 98 CC BD C0 | BHR no nodes | 20170421-14:29 |  |
 | 10081 | F7 97 F8 CB 89 FB 9D 96 | BHR 8 nodes | 20170421-14:29 | 20170424-02:30 |
+| 10081 | F7 97 F8 CB 89 FB 9D 96 | BHR 8 nodes + 128 byte !SH | 20170424-12:12 |  |
 
-# Failures
-## Experiment: Node 10081, 20170421
-- In log file ```udplog_24-04-2017.log``` at 02:30.
+# Experiments
+## Node 10080, 20170421
+- Purpose:
+    - Stress test to check if relaying affects chances of hanging.
+    - No nodes attached.
+    - Compare with 10081.
+
+## Node 10081, 20170421
+- Purpose:
+    - Stress test to check if relaying affects chances of hanging.
+    - 8 nodes attached, each transmitting once per minute.
+    - Compare with 10080.
+- Fails in log file ```udplog_24-04-2017.log``` at 02:30.
 - No activity on serial.
 - LED off.
 - SIM900 LEDs indicating connected to network.
@@ -73,3 +84,10 @@ OK
 - [EEPROM dump](https://github.com/opentrv/OpenTRV-docs/blob/master/docs/testlogs/REV10SoakTest/eeprom_10081-20170424.hex)
     - Only second byte of node associations seem to be overwritten (don't know about other entries).
     - Key is fine.
+
+
+## Node 10081, 20170424
+- Purpose:
+    - Stress test to check if relaying affects chances of hanging.
+    - Additionally, stack check triggers at 128 bytes.
+    - 8 nodes attached, each transmitting once per minute.
