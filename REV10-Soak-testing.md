@@ -91,3 +91,32 @@ OK
     - Stress test to check if relaying affects chances of hanging.
     - Additionally, stack check triggers at 128 bytes.
     - 8 nodes attached, each transmitting once per minute.
+- 
+- Occasionally, valves fail to auth  and then succeed again later.
+```
+OpenTRV: board V0.2 REV10 2017/Apr/24 13:11:18
+{"@":"F797F8CB89FB9D96","T|C16":385,"b":0}
+{"@":"F797F8CB89FB9D96","T|C16":385,"b":0}
+?RX auth E5 FA  // Both E5FA and B3C5 fail to auth.
+?RX auth B3 C5
+?RX auth C5 97  // Ignore this one
+{"@":"F797F8CB89FB9D96","T|C16":386,"b":0}
+?RX auth B3 C5  // E5FA starts authing again, B3C5 fails this cycle and starts working again later.
+?RX auth C5 97
+{"@":"F797F8CB89FB9D96","T|C16":391,"b":0}
+?RX auth C5 97
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+?RX auth A8 C1  // fail reported but I think the packet comes through to the server (might be another TX)
+!SH
+!SH
+```
