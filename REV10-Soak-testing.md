@@ -1,0 +1,75 @@
+- OpenTRV-Arduino-V0p2 tag [20170421-REV10SoakTesting](https://github.com/opentrv/OpenTRV-Arduino-V0p2/releases/tag/20170421-REV10SoakTesting)
+- OTRadioLink tag [20170421-REV10SoakTesting](https://github.com/opentrv/OTRadioLink/releases/tag/20170421-REV10SoakTesting).
+- OTAESGCM tag [20170421-REV10SoakTesting](https://github.com/opentrv/OTAESGCM/releases/tag/20170421-REV10SoakTesting)
+
+# Configuration
+- REV10 Config: REV10_SECURE_BHR
+- REV7 Config: REV7_AS_SECURE_SENSOR + #define ENABLE_FREQUENT_STATS_TX
+
+| Serial No | Sensor ID |
+| --- | --- |
+| 7015 | A8 C1 91 AB A2 D7 C3 F4 |
+| T01 | BF E4 E1 AB D4 ED FD B6 |
+| 7021 | B3 C5 80 87 8E BD AA CE |
+| 7065 | C2 AA A6 A7 95 86 CF A6 |
+| 7034 | 9D A1 A3 C4 A7 80 A2 C7 |
+| 7177 | 9F D0 EC DA 9A C4 F1 8B |
+| 7123 | E5 FA 93 96 93 B0 89 C1 |
+| 7307 | 93 EB F8 85 F2 AD CE A6 |
+
+# Experiments
+| Serial No | Hub ID | role | Start Time | Death Time |
+| --- | --- | :--- | --- | --- |
+| 10080 | C5 97 D0 A9 98 CC BD C0 | BHR no nodes | 20170421-14:29 |  |
+| 10081 | F7 97 F8 CB 89 FB 9D 96 | BHR 8 nodes | 20170421-14:29 | 20170424-02:30 |
+
+# Failures
+## Experiment: Node 10081, 20170421
+- In log file ```udplog_24-04-2017.log``` at 02:30.
+- No activity on serial.
+- LED off.
+- SIM900 LEDs indicating connected to network.
+- On reset, following output:
+```
+OpenTRV: board V0.2 REV10 2017/Apr/20 13:49:10
+{"@":"F797F8CB89FB9D96","T|C16":359,"b":0}
+{"@":"F797F8CB89FB9D96","T|C16":359,"b":0}
+?RX auth B3 C5  // No longer recognising associated nodes
+?RX auth C2 AA
+?RX auth 9D A1
+?RX auth 93 EB
+!SH  // Stack overflow!
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+!SH
+?RX auth 9F D0
+!SH
+!SH
+!SH
+!SH
+!SH
+
+>
+!SH
+
+>A ?
+IDs:
+A8 FF ... F4  // Node associations all have second byte overwritten with 'FF'
+BF FF ... B6
+B3 FF ... CE
+C2 FF ... A6
+9D FF ... C7
+9F FF ... 8B
+E5 FF ... C1
+93 FF ... A6
+OK
+!SH
+```
+
+- [EEPROM dump](https://github.com/opentrv/OpenTRV-docs/blob/master/docs/testlogs/REV10SoakTest/eeprom_10081-20170424.hex)
+    - Only second byte of node associations seem to be overwritten (don't know about other entries).
+    - Key is fine.
