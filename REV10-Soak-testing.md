@@ -147,3 +147,7 @@ OpenTRV: board V0.2 REV10 2017/Apr/24 13:11:18
 - DHD suggests nested interrupts. According to AVR-GCC interrupts docs, they are not usually allowed and have to be enabled explicitly.
     - from http://www.nongnu.org/avr-libc/user-manual/group__avr__interrupts.html
     - "**The AVR hardware clears the global interrupt flag in SREG before entering an interrupt vector. Thus, normally interrupts will remain disabled inside the handler until the handler exits**, where the RETI instruction (that is emitted by the compiler as part of the normal function epilogue for an interrupt handler) will eventually re-enable further interrupts. For that reason, interrupt handlers normally do not nest."
+    - Searched Arduino source for anything that may renable interrupts in an interrupt. Couldn't find anything in places we are using.
+        - ISR(xxx, NO_BLOCK)
+        - sei()
+        - interrupts()
