@@ -120,6 +120,29 @@ OpenTRV: board V0.2 REV10 2017/Apr/24 13:11:18
 !SH
 !SH
 ```
+# Stack Overflow Investigation
+- Moved to REV10SoakTesting Branch
+- Added position reporting to MemoryCheck
+    - You assign a number to each recordIfMinSP.
+    - That number + stack usage at that point is printed each loop.
+    - From this, all !SH's observed (triggered at > 128 bytes left) happen in RFM23BLink._dolisten().
+- Added some stack tracing to MemoryCheck to find out what high risk functions are active.
+    - works by incrementing and decrementing a variable when entering and exiting fn then printing each loop.
+    - Max stack usage observed when following both on called at the same time:
+        - RFM23BLink::handleSimpleInterrupt() and decodeMessageRawRxed()
+        - RFM23BLink::handleSimpleInterrupt() and bareStatsTX()
+    - Some examples of stack usage when above functions are called (going by my stack reporting, worst observed):
+        - basic stack: 755
+        - basic + decodeMessageRawRxed(): 469
+        - basic + bareStatsTX(): 285
+        - basic + RFM23BLink::handleSimpleInterrupt(): 635
+        - basic + RFM23BLink::handleSimpleInterrupt() + decodeMessageRawRxed(): 41
+        - basic + RFM23BLink::handleSimpleInterrupt() + bareStatsTX(): 168
+    - Estimated stack usage of above functions (including callers etc.):
+        - decodeMessageRawRXed(): ```755 - 469 = 286```
+        - bareStatsTX(): ```755 - 285 = 470```
+        - handleSimpleInterrupt(): ```755 - 635 = 120```
+
 # Other Notes
 - DHD suggests nested interrupts. According to AVR-GCC interrupts docs, they are not usually allowed and have to be enabled explicitly.
     - from http://www.nongnu.org/avr-libc/user-manual/group__avr__interrupts.html
