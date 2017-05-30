@@ -10,6 +10,7 @@ Key Features
   * header check 
   * CRC
 * Built-in modulation/demodulation (FSK/GFSK/OOK/bit banging)
+* Uses the Si4430/31
 
 
 
