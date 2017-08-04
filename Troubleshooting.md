@@ -27,3 +27,18 @@
   * Context: REV8 board running REV10 code (CONFIG_REV10_SECURE_BHR)
     * Reason: CONFIG_REV10_SECURE_BHR is expecting a GSM module, but can't find it, so panics.
     * Resolution: Use a more appropriate build config for the board
+
+## REV10 as a secure BHR
+
+### `!r2` printed on the serial console within a couple of seconds of a v0p2 board booting, followed by rapid red flashing LED
+- Expecting a GSM module, but can't find it.
+    - Make sure GSM module is attached and operational.
+    - Make sure the power toggle jumper has been bridged.
+- Server IP address not set.
+    - Make sure the IP address of the destination server has been set.
+
+### `!TX Enc` printed on serial console when REV10 tries to send its own stats, stats not sent but message relaying works.
+- The restart counter may be corrupted.
+    - Clear EEPROM to all 0xFF (note that the default EEPROMClear Arduino will set the EEPROM to all 0s and will therefore not fix the issue).
+    - We have not included a way of fixing this without loading new code or using a programmer, as it is a **major** failure.
+    - **IMPORTANT** When the EEPROM has been cleared, make sure not to re-use the old secret key as this will compromise all past and future secure frame transmissions!
