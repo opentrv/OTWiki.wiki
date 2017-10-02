@@ -1,5 +1,4 @@
-- https://gcc.gnu.org/onlinedocs/gnat_ugn/Static-Stack-Usage-Analysis.html
-- https://mcuoneclipse.com/2015/08/21/gnu-static-stack-usage-analysis/
+This guide was tested on Fedora 26 with Arduino 1.8.x. It should work on other platforms, but file paths may be different.
 
 # Aim
 - [x] To produce a compile time report of stack usage per function.
@@ -7,13 +6,16 @@
 
 # Method
 See:
+- https://gcc.gnu.org/onlinedocs/gnat_ugn/Static-Stack-Usage-Analysis.html
+- https://mcuoneclipse.com/2015/08/21/gnu-static-stack-usage-analysis/
+
 GCC has the -fstack-usage flag, which outputs the stack usage in .su files next to their corresponding .o file.
 Unfortunately, this fails silently when LTO (Link Time Optimization) is used.
 
 __Warning!__ Disabling LTO may cause a large increase in code size/cause your project to fail to link.
 
 To produce a stack usage report in the Arduino environment:
-1. Create `platform.local.txt` in `arduino/hardware/arduino/avr/` with the following entries:
+1. Create `platform.local.txt` in `arduino/hardware/arduino/avr/` (it should be in the same folder as `platform.txt`) with the following entries:
     ```
     compiler.c.extra_flags=
     compiler.c.elf.extra_flags=
