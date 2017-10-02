@@ -8,17 +8,45 @@
 # Method
 See:
 GCC has the -fstack-usage flag, which outputs the stack usage in .su files next to their corresponding .o file.
-Unfortunately, this fails silently when -flto is used.
+Unfortunately, this fails silently when LTO (Link Time Optimization) is used.
 
-__Warning!__ Disabling -flto may cause a large increase in code size/cause your project to fail to link. Make sure you back up platform.txt!
+__Warning!__ Disabling LTO may cause a large increase in code size/cause your project to fail to link.
 
 To produce a stack usage report in the Arduino environment:
-1. Backup `platform.txt` (found in `arduino/hardware/arduino/avr/`).
-1. Edit `platform.txt`:
-    1. Replace `-flto` with `-fstack-usage` at the end of the line beginning with `compiler.cpp.flags`
+1. Create `platform.local.txt` in `arduino/hardware/arduino/avr/` with the following entries:
+    ```
+    compiler.c.extra_flags=
+    compiler.c.elf.extra_flags=
+    compiler.S.extra_flags=
+    compiler.cpp.extra_flags=
+    compiler.ar.extra_flags=
+    compiler.objcopy.eep.extra_flags=
+    compiler.elf2hex.extra_flags=
+    ```    
+1. Append the following options to `compiler.c.extra_flags=` and `compiler.cpp.extra_flags=`, separated by spaces:
+    1. To disable LTO: `-fno-lto`  **Stack analysis will fail without this option!**
+    1. To output stack usage reports: `-fstack-usage`
+    1. To print a warning for functions that exceed a particular amount of stack in bytes (e.g. 100 bytes): `-Wstack-usage=100`
+    1. Example platform.local.txt with all three options:    
+        ```
+        compiler.c.extra_flags=-fno-lto -fstack-usage -Wstack-usage=100
+        compiler.c.elf.extra_flags=
+        compiler.S.extra_flags=
+        compiler.cpp.extra_flags=-fno-lto -fstack-usage -Wstack-usage=100
+        compiler.ar.extra_flags=
+        compiler.objcopy.eep.extra_flags=
+        compiler.elf2hex.extra_flags=
+        ```
 1. Compile your application. If you are compiling with verbose output, you should see something like this in the output window:
     ```
-    "/opt/arduino/hardware/tools/avr/bin/avr-g++" -c -g -Os -Wall -Wextra -std=gnu++11 -fpermissive -fno-exceptions -ffunction-sections -fdata-sections -fno-threadsafe-statics -MMD -fstack-usage -mmcu=atmega328p -DF_CPU=1000000L -DARDUINO=10804 -DARDUINO_AVR_V0P2 -DARDUINO_ARCH_AVR   "-I/opt/arduino/hardware/arduino/avr/cores/arduino" "-I/opt/arduino/hardware/arduino/avr/variants/standard" "/opt/arduino/hardware/arduino/avr/cores/arduino/new.cpp" -o "/tmp/arduino_build_347144/core/new.cpp.o"
+    "/opt/arduino/hardware/tools/avr/bin/avr-g++" -c -g -Os -Wall -Wextra -std=gnu++11 -fpermissive -fno-exceptions -ffunction-sections -fdata-sections -fno-threadsafe-statics -MMD -flto -mmcu=atmega328p -DF_CPU=1000000L -DARDUINO=10804 -DARDUINO_AVR_V0P2 -DARDUINO_ARCH_AVR -fno-lto -fstack-usage -Wstack-usage=100  "-I/opt/arduino/hardware/arduino/avr/cores/arduino" "-I/opt/arduino/hardware/arduino/avr/variants/standard" "-I/home/denzo/Arduino/libraries/OTRadioLink" "-I/home/denzo/Arduino/libraries/OTAESGCM" "-I/opt/arduino/hardware/arduino/avr/libraries/Wire/src" "-I/home/denzo/Arduino/libraries/OTAESGCM/utility" "/home/denzo/Arduino/libraries/OTAESGCM/utility/OTAESGCM_OTAESGCM.cpp" -o "/tmp/arduino_build_154366/libraries/OTAESGCM/utility/OTAESGCM_OTAESGCM.cpp.
+    
+    
+    These lines will only be printed if `-Wstack-usage=100` is passed into the compiler:
+    
+    /home/denzo/Arduino/libraries/OTAESGCM/utility/OTAESGCM_OTAESGCM.cpp: In member function 'virtual bool OTAESGCM::OTAES128GCMGenericBase::gcmEncryptPadded(const uint8_t*, const uint8_t*, const uint8_t*, uint8_t, const uint8_t*, uint8_t, uint8_t*, uint8_t*)':
+    /home/denzo/Arduino/libraries/OTAESGCM/utility/OTAESGCM_OTAESGCM.cpp:513:6: warning: stack usage might be 128 bytes [-Wstack-usage=]
+     bool OTAES128GCMGenericBase::gcmEncryptPadded("
     ```
 1. Navigate to the build directory (in `/tmp/arduino_build_...` on linux). There should be a .su file for each .o file in the core, libraries and sketch folders.
     ```
@@ -43,4 +71,4 @@ To produce a stack usage report in the Arduino environment:
     > OTV0p2_Board_IO_Config.h:127:13:void OTV0P2BASE::LED_HEATCALL_ON_ISR_SAFE()	2	static
     ```
 
-1. In order to restore your build configuration to the default Arduino version, replace `platform.txt` with the backup.
+1. In order to restore your build configuration to the default Arduino version, remove/rename `platform.local.txt`.
