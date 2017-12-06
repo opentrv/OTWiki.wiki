@@ -1,3 +1,19 @@
+Summary of the command line interface available on OpenTRV devices.
+- Note that not all commands/outputs are available on all devices.
+- Links to more detailed information are provided, where available.
+- This document is not complete or exhaustive.
+
+# Secure Pairing
+| Command |  Description | Expected Response |
+| --- | :--- | :--- |
+| `K B xxx` | Set a new encryption key. `xxx` should be a sequence of 16 bytes written in hexadecimal and separated by spaces. |  |
+| `K B *` | Clear the encryption key, if set. |  |
+| `A xxx` | Add a node association. `xxx` should be the ID of the node to be associated with this device. Up to 8 associations may be stored on V0p2 devices. |  |
+| `A *` | Clear all associated node IDs. |  |
+| `A ?` |  Print a list of associated node IDs. Will print the first two and last byte of each node ID in hexadecimal. |  | 
+
+For more information, see [Pairing Devices](https://github.com/opentrv/OTWiki/wiki/Pairing-Devices)
+
 # Warnings and Errors
 Tokens beginning with `?` are warnings and those beginning with  `!` are errors.
 Some tokens will be followed by additional information. These will be indicated by an `...`
