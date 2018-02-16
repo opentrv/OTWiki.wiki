@@ -62,8 +62,8 @@ __Packet__
 | Setting | Value | Unit |
 | :--- | ---: | :--- |
 | Use Manchester encoding | unchecked |  |
-| __Packet TX threshold__ | 48 | bytes |
-| __Packet RX threshold__ | 48 | bytes |
+| Packet TX threshold | 48 | bytes |
+| Packet RX threshold | 48 | bytes |
 | Preamble TX length | 8 | bytes |
 | Preamble RX threshold | 20 | bits |
 | Preamble pattern | Std. 1010 pattern (>=40 bits) |  |
@@ -75,7 +75,7 @@ __Packet__
 | Check CRC at the end of Payload | unchecked |  |
 
 - Rest of CRC settings not used and can be ignored.
-- Don't know what the __bolded__ entries actually do.
+- Packet Xx thresholds control when an interrupt is triggered due to FIFO almost full/empty conditions.
 
 __Interrupts__ Ignored.
 
