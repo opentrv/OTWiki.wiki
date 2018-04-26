@@ -52,3 +52,21 @@ There should be some output in the bottom of the IDE, finishing with
     avrdude done.  Thank you.
 
 You are now bootloaded, and ready to [Install some firmware](REV8-Firmware-Loading-Walrus)... 
+
+## Misc
+### OpenTRV Fuse Settings
+
+See [OpenTRV-Config](https://github.com/opentrv/OpenTRV-Config/blob/master/Arduino/OpenTRV_0.0.5/boards.txt) for full list of Arduino board settings and [Arduino IDE 3rd party Hardware Spec](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification#boardstxt) for a description of how it works.
+```
+opentrv_v0p2.bootloader.low_fuses=0x42
+opentrv_v0p2.bootloader.high_fuses=0xde
+opentrv_v0p2.bootloader.extended_fuses=0x06
+opentrv_v0p2.bootloader.unlock_bits=0x3F
+opentrv_v0p2.bootloader.lock_bits=0x2F
+```
+
+Alternatively, there is a script [here](https://github.com/opentrv/OTMakeSupport/blob/master/Programming%20Scripts/fuse-bootl.sh) for flashing over the command line (requires Mac/Linux and some editing of paths), which uses the following settings: 
+```
+Ulock:w:0x3F:m -Uefuse:w:0x06:m -Uhfuse:w:0xde:m -Ulfuse:w:0x42:m 
+```
+
