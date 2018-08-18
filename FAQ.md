@@ -2,26 +2,23 @@
 
 ## General
 
-### Q: What is Radbot?
+### Q: What is an OpenTRV device?
 
-A: Radbot is a simple, cost-effective, retrofit replacement for traditional Thermostatic Radiator Valves (TRVs). It automatically controls heating by adjusting temperature levels based on whether or not somebody is in a room, helping to save you money and keep you warm and comfortable.
+A: An OpenTRV device is a simple, cost-effective, retrofit replacement for traditional Thermostatic Radiator Valves (TRVs). It automatically controls heating by adjusting temperature levels based on whether or not somebody is in a room, helping to save you money and keep you warm and comfortable.
 
 ![What is OpenTRV](https://docs.google.com/drawings/d/1oPBxoKelujnWJAQssksoY4h5aN6qztwtpNOHovBlLs4/pub?w=666&h=587)
 
-### Q: How do I Use a Radbot (aka TRV1.X)?
+### Q: How do I Use an OpenTRV device (aka TRV1.X)?
 
 A: See  [here](Sample-User-Guide-to-TRV1.X-eg-for-Trial)
 
 ### Q: How much can I really save?
 
-A: Actual energy savings will vary from user to user but it is estimated that with just the Radbot TRV installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the Radbot + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
+A: Actual energy savings will vary from user to user but it is estimated that with just the OpenTRV devices installed on your radiators, the average UK household can save a third of their heating bills (thus around £200 per annum). With the OpenTRV + Boiler Controller kit, UK households can expect to save around 50% of their heating bills so about £300 per annum.  This is from a typical UK dual-fuel gas bill of £750 per annum of which 80% is on space heating and the rest on cooking and hot water.
 
 ### Q: Where is ...?
 
 A:
-* Radbot web site https://myradbot.com
-* Radbot web shop https://myradbot.com/shop
-* Radbot forum https://forum.myradbot.com
 * OpenTRV web site http://opentrv.org.uk
 * OpenTRV mailing lists http://lists.opentrv.org.uk
 * OpenTRV [announcements](http://lists.opentrv.org.uk/pipermail/opentrv-announce/), [interest](http://lists.opentrv.org.uk/pipermail/opentrv-interest/) and [dev](http://lists.opentrv.org.uk/pipermail/opentrv-dev/) mailing lists
@@ -30,9 +27,9 @@ A:
 * OpenTRV AVR-based hardware test code info: https://github.com/opentrv/OpenTRV-Arduino-V0p2/blob/master/HARDWARE_TESTS.txt
 * Damon's OpenTRV pages http://www.earth.org.uk/open-source-programmable-thermostatic-radiator-valve.html
 
-### Q: What's the difference between Radbot and OpenTRV?
+### Q: What's the difference between Vestemi and OpenTRV?
 
-A: OpenTRV is the name of the open source hardware and software project. Radbot is the consumer brand for OpenTRV devices, devised by higher beings not under the influence of ayahuasca. OpenTRV Limited is the name of the company formed to move the needle on carbon saving, via Radbot and other means.
+A: OpenTRV is the name of the open source hardware and software project. Vestemi Limited is the new name for the company, previously called OpenTRV Limited, that is developing a radiator valve based on OpenTRV technology. Vestemi Limited  is the name of the company formed to move the needle on carbon saving, via OpenTRV and other means.
 
 ### Q: What are the different types of boiler controllers?
 
@@ -42,7 +39,7 @@ A [[REV8]] requires an external power supply, 5V to 12V, and has three buttons a
 
 A REV10 has a large orange box on the board containing a power supply, and so can accept mains (220/240V) power. It also has connectors for an Arduino compatible GPRS modem for use when you are not using an internet gateway and still want to have connectivity. There are no buttons and there is only one LED light on a REV10.
 
-Both the [[REV8]] and REV10s have [[RFM23B]] radio modules on board and so can communicate with Radbots. Both have the main function of turning a boiler on and off in response to a call for heat from one of the paired Radbots.
+Both the [[REV8]] and REV10s have [[RFM23B]] radio modules on board and so can communicate with OpenTRV devices. Both have the main function of turning a boiler on and off in response to a call for heat from one of the paired OpenTRV devices.
 
 REV10 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV10
 
@@ -66,11 +63,11 @@ The Walrus board https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Ard
 
 ### Q: What's with all the different product names?
 
-A: Radbot is the name of the device that you screw onto a radiator valve. The PCB that goes into it is known as a REV7, and the combination of a REV7 and the firmware and plastics is known as TRV1.5, meaning the latest version in the TRV1 product line.
+A: An OpenTRV device is the name of the valve head that you screw onto a radiator valve. The PCB that goes into it is known as a REV7, and the combination of a REV7 and the firmware and plastics is known as TRV1.5, meaning the latest version in the TRV1 product line.
 
 REV7 schematic ("valve" PDF): https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/V0p2_Main_PCB_REV7_DORM1_and_REV8/20141127
 
-A stats hub is a REV11 device that can receive data from Radbots and pass it on to other systems, such as a PC or a Raspberry Pi. With different firmware, a REV11 can also be a battery powered node that reports temperature, relative humidity etc. to a stats hub.
+A stats hub is a REV11 device that can receive data from OpenTRV devices and pass it on to other systems, such as a PC or a Raspberry Pi. With different firmware, a REV11 can also be a battery powered node that reports temperature, relative humidity etc. to a stats hub.
 
 REV11 schematic: https://github.com/opentrv/OpenTRV-Arduino-V0p2/tree/master/Arduino/hardware/REV11
 
@@ -78,11 +75,11 @@ REV11 basic hardware test code: https://github.com/opentrv/OpenTRV-Arduino-V0p2/
 
 An internet gateway is the combination of a stats hub and a Raspberry Pi, plus software to communicate across the internet.
 
-The boiler controller will turn your boiler on and off in response to a call for heat from a Radbot. There are two types of boiler controller, a REV8 (without power supply built in hence needing an external power supply) and REV10 (with power supply built in, and capable of relaying stats via a plug in GPRS modem card also). Both of them have grey plastic enclosures.
+The boiler controller will turn your boiler on and off in response to a call for heat from an OpenTRV device. There are two types of boiler controller, a REV8 (without power supply built in hence needing an external power supply) and REV10 (with power supply built in, and capable of relaying stats via a plug in GPRS modem card also). Both of them have grey plastic enclosures.
 
-### Q: How do I change or fit a TRV such as Radbot?
+### Q: How do I change or fit a TRV such as an OpenTRV device?
 
-A: Radbot doesn't need any special tools, but here's a good guide to the process in general.  Just treat Radbot like any other TRV head.
+A: OpenTRV devices don't need any special tools, but here's a good guide to the process in general.  Just treat an OpenTRV device like any other TRV head.
 
 http://www.diydoctor.org.uk/projects/thermostatic-radiator-valves.htm
 
