@@ -46,6 +46,8 @@ vac   : int     - number of hours of vacancy.
 
 gE    : int     - number of days until main energy savings are enabled.
 
-cV    : unknown - unknown
+cV|%  : int     - Cumulative valve movement as a percentage.
+
+err   : int     - error report. See [error table]https://github.com/opentrv/OTRadioLink/blob/f7fc1fdf4728a3608cc15cdebf8ec83d5254c87b/content/OTRadioLink/utility/OTV0P2BASE_ErrorReport.h#L72).
 
 ```
