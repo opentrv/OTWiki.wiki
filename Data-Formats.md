@@ -32,4 +32,4 @@ tS\|C | int | The energy-saving temperature setback in °C.
 vac | int | Number of hours of vacancy.
 gE | int | Number of days until main energy savings are enabled.
 cV\|% | int | Cumulative valve movement as a percentage.
-err | int | Error report. See [error table](https://github.com/opentrv/OTRadioLink/blob/f7fc1fdf4728a3608cc15cdebf8ec83d5254c87b/content/OTRadioLink/utility/OTV0P2BASE_ErrorReport.h#L72).
+err | int | Error report. See [error catalogue](https://github.com/opentrv/OTRadioLink/blob/f7fc1fdf4728a3608cc15cdebf8ec83d5254c87b/content/OTRadioLink/utility/OTV0P2BASE_ErrorReport.h#L72).
