@@ -1,7 +1,7 @@
 * Arduino IDE
     * 20160712: v1.6.8 or newer.
-    * **NOTE**: The 'Arduino AVR Boards' package must be <= v1.6.11.
-    * v1.6.12 introduces some macro definitions that conflict with our macros and constants.
+    * **NOTE**: The 'Arduino AVR Boards' package must be <= v1.6.21.
+    * v1.6.22 upgrades GCC to 5.4, which causes some compilation errors.
 * Eclipse
     * 20160712: Mars or newer.
 * Python
