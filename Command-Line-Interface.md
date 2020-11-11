@@ -7,7 +7,7 @@ The CLI prompt is a `>` and there is then limited time to enter the full command
 
 # Generic commands
 
-In response to the `>` prompt enter the command quickly and terminate with RETURN.
+In response to the `>` prompt, immediately enter the entire command without pausing terminated with RETURN.  For example, using the line entry feature in the Arduino IDE monitor, or with copy and paste of the entire command elsewhere in a terminal program such as screen.
 
 For example in response to `>` enter `E` `RETURN` to turn off the CLI again.
 
