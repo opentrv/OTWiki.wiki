@@ -6,9 +6,9 @@ Summary of the command line interface available on OpenTRV devices.
 # Secure Pairing
 | Command |  Description |
 | --- | :--- |
-| `K B ...` | Set a new encryption key. `...` should be a sequence of 16 bytes written as hexadecimal, separated by spaces. |
+| `K B ...` | Set a new encryption key. `...` should be a sequence of 16 bytes written as hexadecimal, separated by spaces, eg `K B FA AF FA AF FA AF FA AF FA AF FA AF FA AF FA AF`. |
 | `K B *` | Clear the encryption key, if set. |
-| `A ...` | Add a node association. `...` should be the ID of the node to be associated with this device. It should be 8 bytes and written as hexadecimal, separated by spaces. Up to 8 associations may be stored on V0p2 devices. |
+| `A ...` | Add a node association. `...` should be the ID of the node to be associated with this device, eg `A FA AF FA AF FA AF FA AF`. It should be 8 bytes and written as hexadecimal, separated by spaces. Up to 8 associations may be stored on V0p2 devices. |
 | `A *` | Clear all associated node IDs. |
 | `A ?` |  Print a list of associated node IDs. Will print the first two and last byte of each node ID in hexadecimal. |
 | `E` | Exit the CLI (hit RETURN to wake it up again |
