@@ -3,6 +3,18 @@ Summary of the command line interface available on OpenTRV devices.
 - Links to more detailed information are provided, where available.
 - This document is not complete or exhaustive.
 
+The CLI prompt is a `>` and there is then limited time to enter the full command terminated by RETURN else any input is dropped.  This allows the device to maintain a regular 2s sleep/wake pattern and other regular activities such as sampling sensors.
+
+# Generic commands
+
+In response to the `>` prompt enter the command quickly and terminate with RETURN.
+
+For example in response to `>` enter `E` `RETURN` to turn off the CLI again.
+
+| Command |  Description |
+| --- | :--- |
+| `E` | Exit the CLI; hit/send RETURN to wake it up again. |
+
 # Secure Pairing
 | Command |  Description |
 | --- | :--- |
@@ -11,7 +23,6 @@ Summary of the command line interface available on OpenTRV devices.
 | `A ...` | Add a node association. `...` should be the ID of the node to be associated with this device, eg `A FA AF FA AF FA AF FA AF`. It should be 8 bytes and written as hexadecimal, separated by spaces. Up to 8 associations may be stored on V0p2 devices. |
 | `A *` | Clear all associated node IDs. |
 | `A ?` |  Print a list of associated node IDs. Will print the first two and last byte of each node ID in hexadecimal. |
-| `E` | Exit the CLI; hit/send RETURN to wake it up again. |
 | `I` | To show the device's ID. |
 | `I ...` | To set the device's ID, where allowed, eg `I FA AF FA AF FA AF FA AF`. |
 
