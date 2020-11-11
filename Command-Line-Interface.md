@@ -11,6 +11,8 @@ Summary of the command line interface available on OpenTRV devices.
 | `A ...` | Add a node association. `...` should be the ID of the node to be associated with this device. It should be 8 bytes and written as hexadecimal, separated by spaces. Up to 8 associations may be stored on V0p2 devices. |
 | `A *` | Clear all associated node IDs. |
 | `A ?` |  Print a list of associated node IDs. Will print the first two and last byte of each node ID in hexadecimal. |
+| `E` | Exit the CLI (hit RETURN to wake it up again |
+| 'I' | To show the device's ID. |
 
 For more information, see [Pairing Devices](https://github.com/opentrv/OTWiki/wiki/Pairing-Devices)
 
